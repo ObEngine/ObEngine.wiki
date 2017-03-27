@@ -1,0 +1,19 @@
+# Keybinding in ÖbEngine
+
+## Mapping a key to an action
+
+With ÖbEngine, you won't directly do something like this in the code : 
+
+```lua
+function Local.Update(P)
+  if keyboard.pressed("S") then
+    print("S key has been pressed");
+    goDown();
+  end
+end
+```
+
+And this, for one main reason : The user won't be able to change the keybinding without modifying the code.
+That's why ÖbEngine uses an intermediary tool named "Actions".
+
+In the config file of the game you'll be able to define something like : `goDownAction : "S"`
