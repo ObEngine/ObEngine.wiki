@@ -2,7 +2,7 @@
 You can easily draw stuff with ObEngine using `Canvas` Core Lib.
 
 ## Creating the drawing surface
-First of all, you need to import `Canvas` with this line : `Import("Core.Canvas");`
+First of all, you need to import `Canvas` with this line : ```lua Import("Core.Canvas");```
 
 Then you need to create the drawing surface : `local canvas = Core.Canvas.new(200, 100);`
 `canvas` is the name of variable were you'll store the canvas.
