@@ -11,10 +11,10 @@ Then you need to create the drawing surface :
 ```lua
 local canvas = Core.Canvas.new(200, 100);
 ```
-`canvas` is the name of variable were you'll store the canvas.
-`Core.Canvas.new` is the function call to the Canvas constructor.
-`200` is the width of the canvas.
-`100` is the height of the canvas.
+- `canvas` is the name of variable were you'll store the canvas.
+- `Core.Canvas.new` is the function call to the Canvas constructor.
+- `200` is the width of the canvas.
+- `100` is the height of the canvas.
 
 ## Adding a target
 Having a surface to draw is nice but if you can't display your artwork anywhere it's pretty useless isn't it ?
