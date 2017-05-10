@@ -25,3 +25,18 @@ canvas:target(This:LevelSprite());
 ```
 
 ## Adding elements to the canvas
+Everything should be working well now ! But you canvas is still empty, what about adding some stuff on it ?
+
+Here is a list of things you can draw on your canvas : 
+
+### Basic Shapes
+- Rectangle
+- Line
+- Circle
+- Curve (Soon)
+- Polygon (Soon)
+
+### Other elements
+- Text
+- Shader (Soon)
+- Bitmap (Soon)
