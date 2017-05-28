@@ -4,7 +4,7 @@ Here's the minimal GODF content for a GameObject Class named "SampleObject" :
 
 `SampleObject.obj.vili`
 
-```cpp
+```qml
 SampleObject:
 ```
 
