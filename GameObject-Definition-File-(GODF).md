@@ -12,7 +12,7 @@ The location of that file must be : `Data/GameObjects/SampleObject/SampleObject.
 
 There is currently 4 components available for GameObjects : 
 
-```
+```python
 (A)nimator Component :
     String (path) : Path to the Animator root directory
 (C)ollider Component :
@@ -31,3 +31,4 @@ There is currently 4 components available for GameObjects :
     Int (priority) : Priority of script execution (Biggest is first executed)
     String (source) : Source code of the GameObject to load (It's a path to a .lua file)
     List<String> (sources) : List of source code of the GameObject to load (Ignored if source is set)
+```
