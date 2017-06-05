@@ -70,6 +70,7 @@ We saw the `init()` method which take an unique parameter : A map containing som
 
 Here are all the available parameters for all existing elements : 
 
+```yaml
 <Abstract> Element : 
 - <string> id : id of the Element
 
@@ -112,3 +113,4 @@ Here are all the available parameters for all existing elements :
 
 <Element> Circle(Transformable, Colorable) : 
 - <float> radius : Radius of the circle
+```
