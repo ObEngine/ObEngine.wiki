@@ -1,11 +1,11 @@
-#Welcome to MeltingSagaEngine's wiki
+# Welcome to MeltingSagaEngine's wiki
 
-##Introduction
+## Introduction
 
 What is Melting Saga Engine ?
 It's a free, open-source game engine created on top of C++, SFML and Lua.
 
-##Getting Started
+## Getting Started
 
 What about creating a dead simple game : A line runner !
 Here's the resources you may need : allsprites.zip
