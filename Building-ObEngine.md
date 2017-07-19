@@ -116,7 +116,7 @@ If you downloaded VS 2015 or VS 2017 download this one : ![SFMLVC14](https://raw
 If you downloaded MinGW you have to choose between those two depending on your MinGW version.
 ![SFMLMinGW](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Building/sfmldownloadmingw.PNG)
 
-The version I use is the 32-bit version, it's easier to setup and works on more computers, so except if you have good reasons, you should take the 32-bit version.
+The version I use is the 32-bit version, it's easier to setup and works on more computers, so except if you have good reasons (like using MinGW-SEH), you should take the 32-bit version.
 
 Once downloaded, extract it somewhere on your computer.
 
