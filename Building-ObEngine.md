@@ -138,6 +138,14 @@ Now you have to choose where to build the program, create a "build" folder on yo
 
 It's better not to create the "build" folder directly in the ObEngine source folder. 
 
+___
+![CmakeFirstStep](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Building/cmake1.png)
+
+For example here : 
+- `E:\Dev\ObEngine\ObEngine` is the folder where the `CMakeLists.txt` is
+- `E:\Dev\ObEngine\build` is the folder where I wan't CMake to build the ProjectFile / Makefile
+___
+
 The next step is to tell CMake where your SFML folder is.
 
 To do that, click on the "Add Entry" button and fill the following parameters : 
