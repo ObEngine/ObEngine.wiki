@@ -12,10 +12,8 @@ Here are some reasons :
 # Getting the Engine
 
 There is two ways to get ObEngine, choose one !
-### [Direct Download](https://github.com/Sygmei/ObEngine/wiki/Building-ObEngine#direct-download-method)
-Quick and easy to get but painful to update
-### [Git Clone](https://github.com/Sygmei/ObEngine/wiki/Building-ObEngine#git-clone-method)
-A little harder but really easy to update later
+- [Direct Download](https://github.com/Sygmei/ObEngine/wiki/Building-ObEngine#direct-download-method) Quick and easy to get but painful to update
+- [Git Clone](https://github.com/Sygmei/ObEngine/wiki/Building-ObEngine#git-clone-method) A little harder but really easy to update later
 
 ## Direct Download Method
 
