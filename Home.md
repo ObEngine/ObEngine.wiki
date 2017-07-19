@@ -1,8 +1,8 @@
-# Welcome to MeltingSagaEngine's wiki
+# Welcome to ÖbEngine's wiki
 
 ## Introduction
 
-What is Melting Saga Engine ?
+What is ÖbEngine ?
 It's a free, open-source game engine created on top of C++, SFML and Lua.
 
 ## Getting Started
