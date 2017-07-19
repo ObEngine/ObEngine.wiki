@@ -60,6 +60,8 @@ To get the latest updates, go to the folder created by the clone command (ObEngi
 
 ❗️
 When you do a `git clone https://github.com/Sygmei/ObEngine` it creates a new folder named ObEngine, you have to go in this folder in order to issue the `git pull` command, not in the folder you issued the `git clone` command !
+
+To navigate to this folder, just issues the `cd ObEngine` command in the git client.
 ❗️
 
 You can now [build ObEngine](https://github.com/Sygmei/ObEngine/wiki/Building-ObEngine#building-the-engine)
