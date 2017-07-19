@@ -191,5 +191,8 @@ That's it !
 
 Now it's time to compile the engine !
 
+### With Visual Studio
+
+If you created a Visual Studio (2015/2017) ProjectFile with CMake, you should be able to find a ObEngine.sln file in the build folder.
 
 
