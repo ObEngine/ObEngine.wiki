@@ -23,9 +23,41 @@ Then in the code, using the lib [Actions](https://github.com/Sygmei/ObEngine/blo
 ```lua
 Actions = require("Lib/GameLib/Actions");
 
-function Actions.Press.goDownAction()
+function Actions.Pressed.goDownAction()
     print("Down Action has been pressed");
 end
 ```
 
 Just by defining the function, you'll bind an action to a function !
+
+There is 4 kind of Actions you can bind : 
+- Pressed : A key has just been pressed
+- Idle : A key is not pressed (Called every tick)
+- Released : A key has just been released
+- Hold : A key is still pressed (Called every tick)
+
+To bind an action just use the following syntax : 
+
+```lua
+function Actions.<ActionType>.<ActionName>(info)
+    -- Some cool code
+end
+```
+
+Where `<ActionType>` is one of those : 
+- Press
+- Idle
+- Released
+- Hold
+
+And `<ActionName>` is the name of the action previously binded to one key (or more) on the `KeyManager`.
+
+For example : 
+```lua
+function Actions.Pressed.Run(info)
+    Character.speed = 10;
+end
+function Actions.Released.Run(info)
+    Character.speed = 50;
+end
+```
