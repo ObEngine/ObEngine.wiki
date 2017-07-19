@@ -206,4 +206,11 @@ Just click on "Local Windows Debugger" and it should start compiling everything 
 
 > Then just go back to CMake, click on Configure then Generate once again, go back to Visual Studio and click on "Reload Solution" if needed and restart the compilation (by clicking the "Local Windows Debugger" button).
 
+After the compilation if you get a message saying : "Unable to start program '....ALL_BUILD'" then don't worry, it's fine !
+
+Just go to /*yourbuildfolder*/Debug/, you should be able to find `ObEngine.exe`.
+
+Well done ! You compiled ObEngine !
+
+(To use the executable, copy it into /*yourbuildfolder*/engine/)
 
