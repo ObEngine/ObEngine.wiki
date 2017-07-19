@@ -54,7 +54,7 @@ Then, type the following command in the console : `git clone https://github.com/
 
 It will take some time to download everything so be patient :) 
 
-To get the latest updates, go to the folder where you cloned the engine (With your Git Client) and issue a `git pull` command.
+To get the latest updates, go to the folder created by the clone command (ObEngine by default) with your Git Client and issue a `git pull` command.
 
 ❗️
 When you do a `git clone https://github.com/Sygmei/ObEngine` it creates a new folder named ObEngine, you have to go in this folder in order to issue the `git pull` command, not in the folder you issued the `git clone` command !
