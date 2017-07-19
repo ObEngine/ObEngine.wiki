@@ -149,7 +149,7 @@ The next step is to tell CMake where your SFML folder is.
 To do that, click on the "Add Entry" button and fill the following parameters : 
 - Name : SFML_ROOT
 - Type : PATH
-- Value : `Path to the SFML Folder you downloaded and unzipped earlier`
+- Value : *Path to the SFML Folder you downloaded and unzipped earlier*
 
 ![SFMLEntry](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Building/cmakesfml.PNG)
 
@@ -193,9 +193,9 @@ Now it's time to compile the engine !
 
 ### With Visual Studio
 
-If you created a Visual Studio (2015/2017) ProjectFile with CMake, you should be able to find a ObEngine.sln file in the build folder.
+If you created a Visual Studio (2015/2017) ProjectFile with CMake, you should be able to find a `ObEngine.sln` file in the build folder.
 
-Open the ObEngine.sln file with Visual Studio, you should get something like this : 
+Open the `ObEngine.sln` file with Visual Studio, you should get something like this : 
 ![VS](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Building/vssln.PNG)
 
 (The interface might be a bit different on your computer)
