@@ -27,6 +27,8 @@ This method is maybe a bit more difficult but it will be way better to get the e
 
 First of all you need a Git Client (If you don't already have one of course).
 
+___
+
 #### On Windows
 
 Here are some cool git clients for Windows : 
@@ -44,6 +46,7 @@ For example on Debian / Ubuntu you can do a `sudo apt-get install git`
 ___
 
 Once you have your Git Client, navigate to the folder you want the engine to be downloaded to (Using cd commands).
+
 Then, type the following command in the console : `git clone https://github.com/Sygmei/ObEngine`
 
 It will take some time to download everything so be patient :) 
