@@ -153,9 +153,21 @@ To do that, click on the "Add Entry" button and fill the following parameters :
 - Type : PATH
 - Value : `Path to the SFML Folder you downloaded and unzipped earlier`
 
+![SFMLEntry](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Building/cmakesfml.PNG)
+
 Now click on the "Configure" button and select the correct compiler.
 
+(If it asks to create the build folder because it doesn't already exists, just accept)
+
+![CmakeMkdir](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Building/cmakemkdir.PNG)
+
+![CmakeChooseCompiler](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Building/cmakecompilerchoose.PNG)
+
+(On the screenshot I selected Visual Studio 2017 because that's the compiler I use)
+
 When the Configuration is done (The console on the botton should prints : "Configuring done") you can click on the "Generate" button.
+
+![ConfigureOK](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Building/cmakeok.PNG)
 
 When "Generating done" appears on the console, it means you did it !
 
