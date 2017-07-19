@@ -82,6 +82,8 @@ That way, ObEngine compilation is independent from the platform or the compiler.
 
 If you don't already have CMake installed on your computer, get it here : [CMake](https://cmake.org/download/)
 
+For Windows just use the installer : cmake-3.9.0-win64-x64.msi
+
 On Linux you can also install cmake through your package manager.
 
 ## Getting a C++ Compiler
