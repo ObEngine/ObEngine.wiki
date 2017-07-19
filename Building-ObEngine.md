@@ -123,7 +123,11 @@ When "Generating done" appears on the console, it means you did it !
 
 ### On Linux using cmake-cli
 
-Navigate to the ObEngine source folder (where the CMakeLists.txt file is) and simply type `cmake .`. That's it !
+Navigate to the ObEngine source folder (where the CMakeLists.txt file is) and simply type : 
+
+`cmake .`
+
+That's it !
 
 ## Compilation Time !
 
