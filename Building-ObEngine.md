@@ -22,6 +22,8 @@ To get the engine source on Windows there's multiple possibilities, the simplest
 
 Unzip it somewhere and that's it !
 
+You're now ready to [build ObEngine](https://github.com/Sygmei/ObEngine/wiki/Building-ObEngine#building-the-engine)
+
 ## Git Clone Method
 
 This method is maybe a bit more difficult but it will be way better to get the engine updates later ! (As you will only need to do a `git pull` command to get the latest updates !
@@ -57,6 +59,8 @@ To get the latest updates, go to the folder where you cloned the engine (With yo
 ❗️
 When you do a `git clone https://github.com/Sygmei/ObEngine` it creates a new folder named ObEngine, you have to go in this folder in order to issue the `git pull` command, not in the folder you issued the `git clone` command !
 ❗️
+
+You can now [build ObEngine](https://github.com/Sygmei/ObEngine/wiki/Building-ObEngine#building-the-engine)
 
 # Building the Engine
 
