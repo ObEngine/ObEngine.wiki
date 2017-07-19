@@ -1,6 +1,4 @@
-# Building ObEngine
-
-## Reasons to build it
+# Reasons to build it
 
 Let's begin with that : Why should I compile the engine myself rather than downloading the existing executables ?
 
@@ -11,17 +9,17 @@ Here are some reasons :
 - You like to build everything yourself
 - You want some extended debug possibilities
 
-## Getting the Engine
+# Getting the Engine
 
 
-### Direct Download Method
+## Direct Download Method
 
 To get the engine source on Windows there's multiple possibilities, the simplest one is to download the source directly from Github with the "Download Zip" button
 ![Download Zip](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Building/dzip.PNG)
 
 Dezip it somewhere and that's it !
 
-### Git Clone Method
+## Git Clone Method
 
 This method is maybe a bit more difficult but it will be way better to get the engine updates later ! (As you will only need to do a `git pull` command to get the latest updates !
 
@@ -29,7 +27,7 @@ First of all you need a Git Client (If you don't already have one of course).
 
 ___
 
-#### On Windows
+### On Windows
 
 Here are some cool git clients for Windows : 
 - [Cmder](http://cmder.net/) (Choose the (With git-for-windows) version)
@@ -37,7 +35,7 @@ Here are some cool git clients for Windows :
 
 Once downloaded / installed, open the git client.
 
-#### On Linux
+### On Linux
 
 You can install git through your favorite package manager.
 
@@ -52,4 +50,84 @@ Then, type the following command in the console : `git clone https://github.com/
 It will take some time to download everything so be patient :) 
 
 To get the latest updates, go to the folder where you cloned the engine (With your Git Client) and issue a `git pull` command.
+
+# Building the Engine
+
+## Get the SFML
+
+SFML is a great multimedia lib that ObEngine uses for various tasks (Creating a window, displaying Sprites etc...).
+
+That's why SFML is required to build the engine, you can download it from here : [SFML](https://www.sfml-dev.org/download/sfml/2.4.2/index-fr.php).
+
+The version I use is the 32-bit version, it's easier to setup and works on more computers, so except if you have good reasons, you should take the 32-bit version.
+
+Once downloaded, extract it somewhere on your computer.
+
+On Linux you can also download SFML through your package manager.
+
+## Getting CMake
+
+ObEngine uses a powerful tool named CMake to generate ProjectFiles / Makefiles.
+
+That way, ObEngine compilation is independent from the platform or the compiler.
+
+If you don't already have CMake installed on your computer, get it here : [CMake](https://cmake.org/download/)
+
+On Linux you can also install cmake through your package manager.
+
+## Getting a C++ Compiler
+
+Now we have all the dependencies and the source code, we need a compiler to build everything.
+
+Here are some IDE / Compilers that have been tested : 
+- Visual Studio 2015
+- Visual Studio 2017
+- g++ 6.2.0 or more recent (Linux and MinGW)
+
+### On Windows
+
+You can either get : 
+- Get the latest version of [Visual Studio](https://www.visualstudio.com/)
+- Get [MinGW-w64](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/)
+
+### On Linux
+
+You can install g++ through your favorite package manager (Make sure to have at least version 6.2.0).
+
+## Create the ProjectFile / Makefile using CMake
+
+Now we gathered all the requirements, let's create the ProjectFile / Makefile.
+
+### On Windows using cmake-gui
+
+Start the cmake-gui program then click on the "Browse Source..." button.
+
+You should now indicate the ObEngine source is (The folder with CMakeLists.txt file inside that you unzipped / cloned earlier).
+
+Now you have to choose where to build the program, create a "build" folder on your computer and select it using the "Browse Build..." button.
+
+It's better not to create the "build" folder directly in the ObEngine source folder. 
+
+The next step is to tell CMake where your SFML folder is.
+
+To do that, click on the "Add Entry" button and fill the following parameters : 
+- Name : SFML_ROOT
+- Type : PATH
+- Value : `Path to the SFML Folder you downloaded and unzipped earlier`
+
+Now click on the "Configure" button and select the correct compiler.
+
+When the Configuration is done (The console on the botton should prints : "Configuring done") you can click on the "Generate" button.
+
+When "Generating done" appears on the console, it means you did it !
+
+### On Linux using cmake-cli
+
+Navigate to the ObEngine source folder (where the CMakeLists.txt file is) and simply type `cmake .`. That's it !
+
+## Compilation Time !
+
+Now it's time to compile the engine !
+
+
 
