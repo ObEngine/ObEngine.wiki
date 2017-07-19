@@ -221,3 +221,11 @@ Well done ! You compiled ObEngine !
 ### With g++ on Linux
 
 (This part is currently being written)
+
+# You did it !
+
+Well done ! You compiled ObEngine yourself !
+
+Now you can go ahead and create your first project :) 
+
+[Creating a Project](https://github.com/Sygmei/ObEngine/wiki/Hello,-world!)
