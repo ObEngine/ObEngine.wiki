@@ -17,7 +17,7 @@ Here are some reasons :
 To get the engine source on Windows there's multiple possibilities, the simplest one is to download the source directly from Github with the "Download Zip" button
 ![Download Zip](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Building/dzip.PNG)
 
-Dezip it somewhere and that's it !
+Unzip it somewhere and that's it !
 
 ## Git Clone Method
 
