@@ -20,6 +20,8 @@ There is two ways to get ObEngine, choose one !
 To get the engine source on Windows there's multiple possibilities, the simplest one is to download the source directly from Github with the "Download Zip" button
 ![Download Zip](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Building/dzip.PNG)
 
+If you're too lazy to go back to the home page you can also simply download it from here : [ObEngine Source](https://github.com/Sygmei/ObEngine/archive/master.zip) that's the same !
+
 Unzip it somewhere and that's it !
 
 You're now ready to [build ObEngine](https://github.com/Sygmei/ObEngine/wiki/Building-ObEngine#building-the-engine)
