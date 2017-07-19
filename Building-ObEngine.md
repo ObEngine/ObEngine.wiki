@@ -171,6 +171,8 @@ When the Configuration is done (The console on the botton should prints : "Confi
 
 When "Generating done" appears on the console, it means you did it !
 
+(Just to be sure, click again on Configure and Generate as CMake sometimes omit to include SFML the first time).
+
 ___
 
 If your compiler doesn't support <experimental/filesystem> you can untick the _USE_CPP_NEW_FS to get the old version.
@@ -195,4 +197,18 @@ Now it's time to compile the engine !
 
 If you created a Visual Studio (2015/2017) ProjectFile with CMake, you should be able to find a ObEngine.sln file in the build folder.
 
+Open the ObEngine.sln file with Visual Studio, you should get something like this : 
+![VS](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Building/vssln.PNG)
+
+(The interface might be a bit different on your computer)
+
+Just click on "Local Windows Debugger" and it should start compiling everything (It might take a lot of time so go make yourself a ☕️).
+
+❗️ 
+
+If you get a lot of "Cannot open include file : 'SFML...." : Click on Build (on top) > Cancel. 
+
+Then just go back to CMake, click on Configure then Generate once again, go back to Visual Studio and click on "Reload Solution" if needed and restart the compilation (by clicking the "Local Windows Debugger" button).
+
+❗️ 
 
