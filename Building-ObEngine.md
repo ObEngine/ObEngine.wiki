@@ -54,9 +54,15 @@ Once you have your Git Client, navigate to the folder you want the engine to be 
 
 Then, type the following command in the console : `git clone https://github.com/Sygmei/ObEngine`
 
+![Cloning](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Building/clone.png)
+
 It will take some time to download everything so be patient :) 
 
 To get the latest updates, go to the folder created by the clone command (ObEngine by default) with your Git Client and issue a `git pull` command (You should already have the latest updates if you just cloned the repository though).
+
+![cd to ObEngine](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Building/cdobengine.png)
+
+![Pulling](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Building/gitpull.png)
 
 ❗️
 When you do a `git clone https://github.com/Sygmei/ObEngine` it creates a new folder named ObEngine, you have to go in this folder in order to issue the `git pull` command, not in the folder you issued the `git clone` command !
