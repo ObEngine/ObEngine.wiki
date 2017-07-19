@@ -171,6 +171,14 @@ When the Configuration is done (The console on the botton should prints : "Confi
 
 When "Generating done" appears on the console, it means you did it !
 
+___
+
+If your compiler doesn't support <experimental/filesystem> you can untick the _USE_CPP_NEW_FS to get the old version.
+
+![USECPPNEWFS](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Building/newfs.PNG)
+
+___
+
 ### On Linux using cmake-cli
 
 Navigate to the ObEngine source folder (where the CMakeLists.txt file is) and simply type : 
