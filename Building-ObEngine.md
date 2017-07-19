@@ -74,18 +74,6 @@ You can now [build ObEngine](https://github.com/Sygmei/ObEngine/wiki/Building-Ob
 
 # Building the Engine
 
-## Get the SFML
-
-SFML is a great multimedia lib that ObEngine uses for various tasks (Creating a window, displaying Sprites etc...).
-
-That's why SFML is required to build the engine, you can download it from here : [SFML](https://www.sfml-dev.org/download/sfml/2.4.2/index-fr.php).
-
-The version I use is the 32-bit version, it's easier to setup and works on more computers, so except if you have good reasons, you should take the 32-bit version.
-
-Once downloaded, extract it somewhere on your computer.
-
-On Linux you can also download SFML through your package manager.
-
 ## Getting CMake
 
 ObEngine uses a powerful tool named CMake to generate ProjectFiles / Makefiles.
@@ -108,12 +96,31 @@ Here are some IDE / Compilers that have been tested :
 ### On Windows
 
 You can either get : 
-- Get the latest version of [Visual Studio](https://www.visualstudio.com/)
+- Get the latest version of [Visual Studio](https://www.visualstudio.com/) (Choose Community)
 - Get [MinGW-w64](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/)
 
 ### On Linux
 
 You can install g++ through your favorite package manager (Make sure to have at least version 6.2.0).
+
+## Get the SFML
+
+SFML is a great multimedia lib that ObEngine uses for various tasks (Creating a window, displaying Sprites etc...).
+
+That's why SFML is required to build the engine, you can download it from here : [SFML](https://www.sfml-dev.org/download/sfml/2.4.2/index-fr.php).
+
+On Windows you have to download the SFML corresponding to the compiler you downloaded earlier !
+
+If you downloaded VS 2015 or VS 2017 download this one : ![SFMLVC14](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Building/sfmldownload.PNG)
+
+If you downloaded MinGW you have to choose between those two depending on your MinGW version.
+![SFMLMinGW](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Building/sfmldownloadmingw.PNG)
+
+The version I use is the 32-bit version, it's easier to setup and works on more computers, so except if you have good reasons, you should take the 32-bit version.
+
+Once downloaded, extract it somewhere on your computer.
+
+On Linux you can also download SFML through your package manager.
 
 ## Create the ProjectFile / Makefile using CMake
 
