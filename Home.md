@@ -95,8 +95,10 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
 : Learn more about the triggers
   - [🔫 Triggers](http://localhost)
 : The simpliest Trigger class
-  - [🔫 TriggerGroup and TriggerDatabase](http://localhost)
-: Managing Triggers with TriggerGroup and TriggerDatabase
+  - [🔫 TriggerGroup](http://localhost)
+: Managing Triggers with TriggerGroup
+  - [🔫 TriggerDatabase](http://localhost)
+: Managing TriggerGroup with TriggerDatabase
   - [🔫 TriggerDelay](http://localhost)
 : Delaying Triggers
   - [🔫 Managing a TriggerGroup](http://localhost)
