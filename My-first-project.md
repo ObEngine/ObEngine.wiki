@@ -31,3 +31,11 @@ Once again, it should display the following success message :
 `Workspace 'MyFirstProject' has been successfully mounted`
 
 ![UseWorkspace](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Toolkit/useworkspace.PNG)
+
+That's all, you now have a working project :) 
+
+You can quit the Toolkit using the closing button on the top right or using the "exit" command.
+
+If you need more details on the Toolkit and how it works, you can check this : [Toolkit Guide](https://github.com/Sygmei/ObEngine/wiki/The-Toolkit)
+
+On the next guide we will see how to create your first map on this project : [My first map](https://github.com/Sygmei/ObEngine/wiki/My-first-map)
