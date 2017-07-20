@@ -47,3 +47,9 @@
 - [⬇️ Extending Toolkit](http://localhost)
 - [🛠 Your own commands](http://localhost)
 - [⌨️ Autocompletion](http://localhost)
+
+## 😉 Bonus
+- [❓ F.A.Q](http://localhost)
+- [💾 License](http://localhost)
+- [🆘 Contributing](http://localhost)
+- [🎢 Roadmap](http://localhost)
