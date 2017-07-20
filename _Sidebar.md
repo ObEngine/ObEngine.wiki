@@ -11,6 +11,7 @@
 - [🔳 EditorGrid](http://localhost)
 - [🤖 GameObjects](http://localhost)
 - [🖊 Scripting](http://localhost)
+- [📜 Read the Docs](http://localhost)
 - [👨‍💻 Debugging](http://localhost)
 - [🔉 Sounds and Musics](http://localhost)
 - [🗄 Vili Format](http://localhost)
