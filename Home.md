@@ -147,7 +147,7 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
   - [🗄 Ranges](http://localhost)
 : Ranges in Vili
   - [🗄 NodeIterator and NodeValidator](http://localhost)
-: Advanced tasks with NodeIterator and NodeValidator
+: Advanced tasks with Vili nodes
 - [💀 Errors in ÖbEngine](http://localhost)
 : Handling and creating errors in ÖbEngine
 - [📦 Packages and dependencies](http://localhost)
