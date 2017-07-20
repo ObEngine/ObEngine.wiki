@@ -36,8 +36,26 @@ This folder will contain all the created GameObjects
 
 This folder will contain all scripts not related to GameObjects
 
-### 📂Maps
+### 📂 Maps
 
 This folder will contains all maps of the project
 
-####
+#### 📄 MyFirstMap.map.vili
+
+This is the map you created during this tutorial [My first map](https://github.com/Sygmei/ObEngine/wiki/My-first-map)
+
+## 📂 Sprites
+
+This folder contains all the sprites of the game
+
+### 📂 GameObjects
+
+Will contains textures / animations for the GameObjects
+
+### 📂 LevelSprites
+
+Will contains textures that you can directly place in the map
+
+# 📄 Mount.vili
+
+This file is really important, you will discover why later :)
