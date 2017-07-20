@@ -10,17 +10,23 @@ Of course no need to stay at the root of this folder, you can organize the sprit
 
 For example let's imagine your project is a Terraria-like game, your folder could look like this : 
 
-- LevelSprites
-  - Tiles
-    - Rock
-    - Dirt
-    - Grass
-  - Objects
-    - Coins
-    - Potions
-  - Weapons
-    - Swords
-    - Bows
+```
+📂 LevelSprites
+├───📂 Tiles
+│   ├───📂 Rock
+│   │   └───🖼 Rock.jpg
+│   ├───📂 Dirt
+│   │   ├───🖼 Dirt1Tile.png
+│   │   └───🖼 Dirt2Tile.png
+│   └───📂 Grass
+│       └───🖼 GrassTile.png
+├───📂 Weapons
+│   ├───📂 Swords
+│   │   └───🖼 Sword1.gif
+│   └───📂 Bows
+│       └───🖼 Bow1.gif
+└───🖼 Background.png
+```
 
 LevelSprites supports the following image formats : 
 - bmp
