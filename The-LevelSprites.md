@@ -44,4 +44,13 @@ To test the LevelSprite I will provide you a beautiful sprite :
 
 That you can download right there : [Sprite](https://raw.githubusercontent.com/Sygmei/ObWiki/master/logo.png)
 
+Now create a folder named `Eggplants` (not specific at all), in the LevelSprites folder and put the image in it, your folder should look like that now : 
+
+```
+📂 LevelSprites
+└───📂 Eggplants
+    └───🖼 logo.png
+```
+
+
 Now you know everything about the LevelSprite, what about learning about the [Colliders](https://github.com/Sygmei/ObEngine/wiki/The-Colliders)
