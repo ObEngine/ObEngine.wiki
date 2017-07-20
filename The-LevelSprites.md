@@ -52,5 +52,10 @@ Now create a folder named `Eggplants` (not specific at all), in the LevelSprites
     └───🖼 logo.png
 ```
 
+Now open the map you created previously in [My first map](https://github.com/Sygmei/ObEngine/wiki/My-first-map).
+
+The interface should look like this : 
+
+![Editor](https://raw.githubusercontent.com/Sygmei/ObWiki/master/GettingStarted/editor.png)
 
 Now you know everything about the LevelSprite, what about learning about the [Colliders](https://github.com/Sygmei/ObEngine/wiki/The-Colliders)
