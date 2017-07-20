@@ -10,3 +10,5 @@ First of all, to start the Toolkit, open a terminal (or cmd on Windows), go to t
 
 It will open a little graphical console window looking like that : 
 
+![Toolkit](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Toolkit/toolkit.PNG)
+
