@@ -5,6 +5,7 @@
 - [Building ObEngine](https://github.com/Sygmei/ObEngine/wiki/Building-ObEngine)
 - [My first project](https://github.com/Sygmei/ObEngine/wiki/My-first-project)
 - [My first map](https://github.com/Sygmei/ObEngine/wiki/My-first-map)
+- [Project Structure](https://github.com/Sygmei/ObEngine/wiki/Project-Structure)
 
 ## Using the Toolkit
 
