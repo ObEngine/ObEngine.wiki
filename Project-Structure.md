@@ -5,13 +5,14 @@ Go in Workspace/MyFirstProject (The project you created during [My first project
 The folder tree should looks like that : 
 
 ```yaml
-- Data/
-  - GameObjects/
-  - GameScripts/
-  - Maps/
-    - MyFirstMap.map.vili
-- Sprites/
-  - GameObjects/
-  - LevelSprites/
-- Mount.vili
+MyFirstProject/
+├───Data
+│   ├───GameObjects
+│   ├───GameScripts
+│   └───Maps
+│       └─── MyFirstMap.map.vili
+├───Sprites
+│   ├───GameObjects
+│   └───LevelSprites
+└───Mount.vili
 ```
