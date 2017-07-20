@@ -58,4 +58,22 @@ The interface should look like this :
 
 ![Editor](https://raw.githubusercontent.com/Sygmei/ObWiki/master/GettingStarted/editor.png)
 
+You should notice an `Editor Menu` button on top-right of the Window, click on it to get the following screen : 
+
+![EditorMenu](https://raw.githubusercontent.com/Sygmei/ObWiki/master/GettingStarted/editormenu.png)
+
+Now click on the "Sprites" tab on top, if you followed everything correctly you should get that : 
+
+![EditorSprites](https://raw.githubusercontent.com/Sygmei/ObWiki/master/GettingStarted/editorsprites.png)
+
+Now go in the `Eggplants` folder by clicking on it.
+
+Without any surprise we found our little eggplant friend : 
+
+![EditorLogo](https://raw.githubusercontent.com/Sygmei/ObWiki/master/GettingStarted/editorlogo.png)
+
+Once again, click on it to make it spawn on the map : 
+
+![SpriteInMap](https://raw.githubusercontent.com/Sygmei/ObWiki/master/GettingStarted/spriteinmap.png)
+
 Now you know everything about the LevelSprite, what about learning about the [Colliders](https://github.com/Sygmei/ObEngine/wiki/The-Colliders)
