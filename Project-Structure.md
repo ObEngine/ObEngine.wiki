@@ -59,3 +59,7 @@ Will contains textures that you can directly place in the map
 ## 📄 Mount.vili
 
 This file is really important, you will discover why later :)
+
+If you remember well, you created a map previously, but it's still empty, what about adding some stuff in it ?
+
+That's what we gonna see in the next chapter : [LevelSprites](https://github.com/Sygmei/ObEngine/wiki/The-LevelSprites)
