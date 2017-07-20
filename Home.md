@@ -18,7 +18,7 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
 : Create your first empty map !
 - [📏 Project Structure](https://github.com/Sygmei/ObEngine/wiki/Project-Structure)
 : Learn about the folder structure of an ÖbEngine project
-- [🎨 LevelSprites](https://github.com/Sygmei/ObEngine/wiki/The-LevelSprites)
+- [🖼 LevelSprites](https://github.com/Sygmei/ObEngine/wiki/The-LevelSprites)
 : Add some sprites to your level
 - [📐 Colliders](https://github.com/Sygmei/ObEngine/wiki/The-Colliders)
 : Add some colliders to your level
@@ -89,7 +89,7 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
 : Use Chronometer and FramerateCounter
   - [⌚️ FramerateManager](http://localhost)
 : Manage DeltaTime and more with the FramerateManager
-- [🖌 Using the Canvas](http://localhost)
+- [🎨 Using the Canvas](http://localhost)
 : Draw stuff using the Canvas !
 - [🔫 Triggers](http://localhost)
 : Learn more about the triggers
