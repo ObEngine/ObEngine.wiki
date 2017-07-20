@@ -13,35 +13,59 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
 ## 🏁 Getting started
 
 - [🖊 My first project](https://github.com/Sygmei/ObEngine/wiki/My-first-project)
-Create a simple empty project !
+: Create a simple empty project !
 - [🗺 My first map](https://github.com/Sygmei/ObEngine/wiki/My-first-map)
+: Create your first empty map !
 - [📏 Project Structure](https://github.com/Sygmei/ObEngine/wiki/Project-Structure)
+: Learn about the folder structure of an ÖbEngine project
 - [🎨 LevelSprites](https://github.com/Sygmei/ObEngine/wiki/The-LevelSprites)
+: Add some sprites to your level
 - [📐 Colliders](https://github.com/Sygmei/ObEngine/wiki/The-Colliders)
+: Add some colliders to your level
 - [🔳 EditorGrid](http://localhost)
+: Use a grid for precise level edition
 - [🤖 GameObjects](http://localhost)
+: Add dynamic objects on your map !
   - [🤖 GameObjects Definition File](http://localhost)
+: Define GameObjects and their Components
   - [🤖 GameObjects Requirements](http://localhost)
+: Define Requirements for your Objects
   - [🤖 Add GameObjects on map](http://localhost)
+: Add your GameObjects on the map
 - [🖊 Scripting](http://localhost)
+: Learn how to script in ÖbEngine
   - [🖊 Some basic Lua](http://localhost)
+: Some basic required Lua knowledge
   - [🖊 Local Events](http://localhost)
+: Local GameObject events
   - [🖊 Access Components](http://localhost)
+: Access the Components of the GameObjects
   - [🖊 Requirements and parameters](http://localhost)
+: Access the requirements values !
   - [🖊 Imports and Hooks](http://localhost)
+: Import code and hooks from C++
 - [📜 Read the Docs](http://localhost)
+: Read docs to learn more about the engine
 - [👨‍💻 Debugging](http://localhost)
+: Kill all the bugs !
 - [🔉 Sounds and Musics](http://localhost)
-  - [🔉 Sounds](http://localhost)
-  - [🔉 Musics](http://localhost)
+: Add some sounds and musics to your game
 - [🗄 Vili Format](http://localhost)
+: Tutorial on Vili
   - [🗄 What is Vili](http://localhost)
+: Introducing Vili Format
   - [🗄 Syntax](http://localhost)
+: Syntax of Vili
   - [🗄 Attributes](http://localhost)
+: Attributes in Vili
   - [🗄 DataTypes](http://localhost)
+: DataTypes in Vili
   - [🗄 Parsing and Writing](http://localhost)
+: Parsing .vili files and write .vili files
   - [🗄 Using Vili](http://localhost)
+: Using vili in your scripts !
   - [🗄 Imports](http://localhost)
+: Import vili files from your vili files !
 
 ## 😨 Getting further
 
