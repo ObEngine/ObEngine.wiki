@@ -76,4 +76,13 @@ Once again, click on it to make it spawn on the map :
 
 ![SpriteInMap](https://raw.githubusercontent.com/Sygmei/ObWiki/master/GettingStarted/spriteinmap.png)
 
+If you check carefully the last screen, you can see that the first droplist on top is set on "LevelSprites".
+
+As you can guess, this mode is about manipulating LevelSprites.
+As it's the current thing we are learning you can click on the DropList and select "LevelSprites".
+
+Now you should be able to move the Eggplant with your cursor by clicking on it, holding the left-click and moving your cursor around.
+
+![MovingSprite](https://github.com/Sygmei/ObWiki/raw/master/GettingStarted/movingsprite.gif)
+
 Now you know everything about the LevelSprite, what about learning about the [Colliders](https://github.com/Sygmei/ObEngine/wiki/The-Colliders)
