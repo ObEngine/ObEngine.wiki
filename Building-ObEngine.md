@@ -228,4 +228,4 @@ Well done ! You compiled ObEngine yourself !
 
 Now you can go ahead and create your first project :) 
 
-[Creating a Project](https://github.com/Sygmei/ObEngine/wiki/Hello,-world!)
+[Creating a Project](https://github.com/Sygmei/ObEngine/wiki/My-first-project)
