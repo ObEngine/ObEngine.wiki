@@ -1,5 +1,7 @@
 # ÖbEngine Wiki
 
+[Home :house:](https://github.com/Sygmei/ObEngine/wiki)
+
 ## Getting started
 
 - [Building ObEngine](https://github.com/Sygmei/ObEngine/wiki/Building-ObEngine)
