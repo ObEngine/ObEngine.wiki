@@ -13,6 +13,7 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
 ## 🏁 Getting started
 
 - [🖊 My first project](https://github.com/Sygmei/ObEngine/wiki/My-first-project)
+Create a simple empty project !
 - [🗺 My first map](https://github.com/Sygmei/ObEngine/wiki/My-first-map)
 - [📏 Project Structure](https://github.com/Sygmei/ObEngine/wiki/Project-Structure)
 - [🎨 LevelSprites](https://github.com/Sygmei/ObEngine/wiki/The-LevelSprites)
