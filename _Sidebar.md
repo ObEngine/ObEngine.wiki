@@ -9,6 +9,7 @@
 - [🗺 My first map](https://github.com/Sygmei/ObEngine/wiki/My-first-map)
 - [📏 Project Structure](https://github.com/Sygmei/ObEngine/wiki/Project-Structure)
 - [🎨 The LevelSprites](https://github.com/Sygmei/ObEngine/wiki/The-LevelSprites)
+- [📐 The Colliders](https://github.com/Sygmei/ObEngine/wiki/The-Colliders)
 
 ## Using the Toolkit
 
