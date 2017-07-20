@@ -11,6 +11,7 @@ Want to learn how to use it ?
 Fine ! That's what this Wiki is for, take your time and enjoy !
 
 ## 🏁 Getting started
+
 - [🖊 My first project](https://github.com/Sygmei/ObEngine/wiki/My-first-project)
 - [🗺 My first map](https://github.com/Sygmei/ObEngine/wiki/My-first-map)
 - [📏 Project Structure](https://github.com/Sygmei/ObEngine/wiki/Project-Structure)
@@ -42,6 +43,7 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
   - [🗄 Imports](http://localhost)
 
 ## 😨 Getting further
+
 - [📽 Animations](http://localhost)
   - [📽 Animation Files](http://localhost)
   - [📽 Animation Commands](http://localhost)
@@ -69,8 +71,6 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
 - [📏 Coordinates and Transform](http://localhost)
 - [📷 Camera](http://localhost)
 - [🗺 Map files](http://localhost)
-
-
 - [🏭 The ResourceManager](http://localhost)
 
 ## 😭 Advanced knowledge
