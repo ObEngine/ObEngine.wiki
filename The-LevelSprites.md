@@ -85,4 +85,8 @@ Now you should be able to move the Eggplant with your cursor by clicking on it, 
 
 ![MovingSprite](https://github.com/Sygmei/ObWiki/raw/master/GettingStarted/movingsprite.gif)
 
+You can also resize the Sprite using one of the 8 points around the Sprite : 
+
+![ResizingSprite](https://raw.githubusercontent.com/Sygmei/ObWiki/master/GettingStarted/resizesprite.gif)
+
 Now you know everything about the LevelSprite, what about learning about the [Colliders](https://github.com/Sygmei/ObEngine/wiki/The-Colliders)
