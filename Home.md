@@ -1,11 +1,14 @@
 # Welcome to ÖbEngine's wiki
 
-[🏠 Home](https://github.com/Sygmei/ObEngine/wiki)
-
 ## Introduction
 
 What is ÖbEngine ?
-It's a free, open-source game engine created on top of C++, SFML and Lua.
+
+It's a free, open-source 2d game engine created on top of C++, SFML and Lua.
+
+Want to learn how to use it ?
+
+Fine ! That's what this Wiki is for, take your time and enjoy !
 
 ## 🏁 Getting started
 - [🏗 Building ObEngine](https://github.com/Sygmei/ObEngine/wiki/Building-ObEngine)
