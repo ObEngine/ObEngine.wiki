@@ -32,4 +32,10 @@ LevelSprites supports the following image formats :
 - hdr
 - pic
 
+To test the LevelSprite I will provide you a beautiful sprite : 
+
+![ObEngine Logo](https://raw.githubusercontent.com/Sygmei/ObWiki/master/logo.png)
+
+That you can download right there : [Sprite](https://raw.githubusercontent.com/Sygmei/ObWiki/master/logo.png)
+
 Now you know everything about the LevelSprite, what about learning about the [Colliders](https://github.com/Sygmei/ObEngine/wiki/The-Colliders)
