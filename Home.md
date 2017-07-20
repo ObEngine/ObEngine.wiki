@@ -1,18 +1,61 @@
 # Welcome to ÖbEngine's wiki
 
+[🏠 Home](https://github.com/Sygmei/ObEngine/wiki)
+
 ## Introduction
 
 What is ÖbEngine ?
 It's a free, open-source game engine created on top of C++, SFML and Lua.
 
-## Getting Started
+## 🏁 Getting started
+- [🏗 Building ObEngine](https://github.com/Sygmei/ObEngine/wiki/Building-ObEngine)
+- [🖊 My first project](https://github.com/Sygmei/ObEngine/wiki/My-first-project)
+- [🗺 My first map](https://github.com/Sygmei/ObEngine/wiki/My-first-map)
+- [📏 Project Structure](https://github.com/Sygmei/ObEngine/wiki/Project-Structure)
+- [🎨 LevelSprites](https://github.com/Sygmei/ObEngine/wiki/The-LevelSprites)
+- [📐 Colliders](https://github.com/Sygmei/ObEngine/wiki/The-Colliders)
+- [🔳 EditorGrid](http://localhost)
+- [🤖 GameObjects](http://localhost)
+- [🖊 Scripting](http://localhost)
+- [📜 Read the Docs](http://localhost)
+- [👨‍💻 Debugging](http://localhost)
+- [🔉 Sounds and Musics](http://localhost)
+- [🗄 Vili Format](http://localhost)
 
-What about creating a dead simple game : A line runner !
-Here's the resources you may need : allsprites.zip
-And of course the lastest version of the engine : engine.zip
-First of all, unzip the engine, and start the toolkit with cmd : ```Engine.exe -mode toolkit```
+## 😨 Getting further
+- [⌚️ Manipulating Time](http://localhost)
+- [🚶 Mounting and Paths](http://localhost)
+- [📁 File Loaders](http://localhost)
+- [👨‍🏭 Workspaces](http://localhost)
+- [📽 Animations](http://localhost)
+- [📏 Coordinates](http://localhost)
+- [📷 Camera](http://localhost)
+- [🗺 Map files](http://localhost)
+- [🖱 Cursor and Constraints](http://localhost)
+- [⌨️ Keyboard and Actions](http://localhost)
+- [🔫 Triggers](http://localhost)
+- [🏭 The ResourceManager](http://localhost)
+- [🖌 Using the Canvas](http://localhost)
+- [✂️ Using Utils](http://localhost)
 
-You'll get a prompt where you can enter commands.
-To create a game, you should first create a project (named Workspace in the Engine) by typing the command ```workspace create linerunner``` and then ```workspace use linerunner``` to set it as your default workspace.
-After that, you should have a folder named "linerunner" in the EngineFolder/Workspaces.
+## 😭 Advanced knowledge
+- [🔫 Advanced Triggers](http://localhost)
+- [📏 Advanced Coordinates](http://localhost)
+- [🚋 Trajectories](http://localhost)
+- [🗄 Advanced Vili](http://localhost)
+- [💀 Errors in ÖbEngine](http://localhost)
+- [📦 Packages and dependencies](http://localhost)
+- [👷 Extending ÖbEngine](http://localhost)
+- [🎮 Distribution](http://localhost)
+ 
+## 🔨 Using the Toolkit
+- [🔧 The Toolkit](https://github.com/Sygmei/ObEngine/wiki/The-Toolkit)
+- [⬇️ Extending Toolkit](http://localhost)
+- [🛠 Your own commands](http://localhost)
+- [⌨️ Autocompletion](http://localhost)
 
+## 😉 Bonus
+- [❓ F.A.Q](http://localhost)
+- [💾 License](http://localhost)
+- [🆘 Contributing](http://localhost)
+- [🎢 Roadmap](http://localhost)
