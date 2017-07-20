@@ -19,3 +19,7 @@ Enter `MyFirstMap` on the input at the bottom of the window
 Then click the big ➕ button to create the map, it should now looks like that : 
 
 ![MapChoose3](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Toolkit/mapchoose3.PNG)
+
+Good job :) You now have your first map, to edit it, click on the map in the list !
+
+Now we will see how is structured a project in ÖbEngine : [Project Structure](https://github.com/Sygmei/ObEngine/wiki/Project-Structure)
