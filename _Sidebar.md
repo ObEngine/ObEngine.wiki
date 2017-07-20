@@ -1,6 +1,6 @@
 # ÖbEngine Wiki
 
-[Home 🏠](https://github.com/Sygmei/ObEngine/wiki)
+[🏠 Home](https://github.com/Sygmei/ObEngine/wiki)
 
 ## Getting started
 
