@@ -49,12 +49,12 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
   - [📽 Animator](http://localhost)
 - [✂️ Using Utils](http://localhost)
 - [⌚️ Manipulating Time](http://localhost)
-  - [⌚️ TimeUtils]
+  - [⌚️ TimeUtils](http://localhost)
   - [⌚️ Chronometer and FramerateCounter](http://localhost)
   - [⌚️ FramerateManager](http://localhost)
 - [🖌 Using the Canvas](http://localhost)
 - [🔫 Triggers](http://localhost)
-  - [🔫 Triggers]
+  - [🔫 Triggers](http://localhost)
   - [🔫 TriggerGroup and TriggerDatabase](http://localhost)
   - [🔫 TriggerDelay](http://localhost)
   - [🔫 Managing a TriggerGroup](http://localhost)
