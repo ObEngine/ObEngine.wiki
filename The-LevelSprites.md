@@ -31,3 +31,5 @@ LevelSprites supports the following image formats :
 - psd
 - hdr
 - pic
+
+Now you know everything about the LevelSprite, what about learning about the [Colliders](https://github.com/Sygmei/ObEngine/wiki/The-Colliders)
