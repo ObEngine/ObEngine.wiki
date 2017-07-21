@@ -22,49 +22,47 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
 : Add some sprites to your level
 - [📐 Colliders](https://github.com/Sygmei/ObEngine/wiki/The-Colliders)
 : Add some colliders to your level
-- [🔳 EditorGrid](http://localhost)
+- [🔳 EditorGrid](https://github.com/Sygmei/ObEngine/wiki/EditorGrid)
 : Use a grid for precise level edition
-- [🤖 GameObjects](http://localhost)
+- [🤖 GameObjects](https://github.com/Sygmei/ObEngine/wiki/GameObjects)
 : Add dynamic objects on your map !
-  - [🤖 GameObjects Definition File](http://localhost)
+  - [🤖 GameObjects Definition File](https://github.com/Sygmei/ObEngine/wiki/GameObjects-:-GameObjects-Definition-File)
 : Define GameObjects and their Components
-  - [🤖 GameObjects Requirements](http://localhost)
+  - [🤖 GameObjects Requirements](https://github.com/Sygmei/ObEngine/wiki/GameObjects-:-GameObjects-requirements)
 : Define Requirements for your Objects
-  - [🤖 Add GameObjects on map](http://localhost)
+  - [🤖 Add GameObjects on map](https://github.com/Sygmei/ObEngine/wiki/GameObjects-:-Add-GameObjects-on-map)
 : Add your GameObjects on the map
-- [🖊 Scripting](http://localhost)
+- [🖊 Scripting](https://github.com/Sygmei/ObEngine/wiki/Scripting)
 : Learn how to script in ÖbEngine
-  - [🖊 Some basic Lua](http://localhost)
+  - [🖊 Some basic Lua](https://github.com/Sygmei/ObEngine/wiki/Scripting-:-Some-Basic-Lua)
 : Some basic required Lua knowledge
-  - [🖊 Local Events](http://localhost)
+  - [🖊 Local Events](https://github.com/Sygmei/ObEngine/wiki/Scripting-:-Local-Events)
 : Local GameObject events
-  - [🖊 Access Components](http://localhost)
+  - [🖊 Access Components](https://github.com/Sygmei/ObEngine/wiki/Scripting-:-Access-Components)
 : Access the Components of the GameObjects
-  - [🖊 Requirements and parameters](http://localhost)
+  - [🖊 Requirements and parameters](https://github.com/Sygmei/ObEngine/wiki/Scripting-:-Requirements-and-parameters)
 : Access the requirements values !
-  - [🖊 Imports and Hooks](http://localhost)
+  - [🖊 Imports and Hooks](https://github.com/Sygmei/ObEngine/wiki/Scripting-:-Import-and-Hooks)
 : Import code and hooks from C++
-- [📜 Read the Docs](http://localhost)
+- [📜 Read the Docs](https://github.com/Sygmei/ObEngine/wiki/Read-the-Docs)
 : Read docs to learn more about the engine
-- [👨‍💻 Debugging](http://localhost)
+- [👨‍💻 Debugging](https://github.com/Sygmei/ObEngine/wiki/Debugging)
 : Kill all the bugs !
-- [🔉 Sounds and Musics](http://localhost)
+- [🔉 Sounds and Musics](https://github.com/Sygmei/ObEngine/wiki/Sounds-and-Musics)
 : Add some sounds and musics to your game
-- [🗄 Vili Format](http://localhost)
+- [🗄 Vili Format](https://github.com/Sygmei/ObEngine/wiki/Vili-Format)
 : Tutorial on Vili
-  - [🗄 What is Vili](http://localhost)
-: Introducing Vili Format
-  - [🗄 Syntax](http://localhost)
+  - [🗄 Syntax](https://github.com/Sygmei/ObEngine/wiki/Vili-Format-:-Syntax)
 : Syntax of Vili
-  - [🗄 Attributes](http://localhost)
+  - [🗄 Attributes](https://github.com/Sygmei/ObEngine/wiki/Vili-Format-:-Attributes)
 : Attributes in Vili
-  - [🗄 DataTypes](http://localhost)
+  - [🗄 DataTypes](https://github.com/Sygmei/ObEngine/wiki/Vili-Format-:-DataTypes)
 : DataTypes in Vili
-  - [🗄 Parsing and Writing](http://localhost)
+  - [🗄 Parsing and Writing](https://github.com/Sygmei/ObEngine/wiki/Vili-Format-:-Parsing-and-Writing)
 : Parsing .vili files and write .vili files
-  - [🗄 Using Vili](http://localhost)
+  - [🗄 Using Vili](https://github.com/Sygmei/ObEngine/wiki/Vili-Format-:-Using-Vili)
 : Using vili in your scripts !
-  - [🗄 Imports](http://localhost)
+  - [🗄 Imports](https://github.com/Sygmei/ObEngine/wiki/Vili-Format-:-Imports)
 : Import vili files from your vili files !
 
 ## 😨 Getting further
