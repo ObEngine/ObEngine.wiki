@@ -182,7 +182,7 @@ Using the Toolkit commands
 : Frequently Asked Questions
 - [💾 License](http://localhost)
 : ÖbEngine's license
-- [🆘 Contributing](http://localhost)
+- [🆘 Contributing](https://github.com/Sygmei/ObEngine/blob/master/CONTRIBUTING.md)
 : Contributing to ÖbEngine
 - [🎢 Roadmap](http://localhost)
 : ÖbEngine's Roadmap
