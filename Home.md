@@ -123,6 +123,7 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
 : Handle Camera(s)
 - [🗺 Map files](http://localhost)
 : Understand Map File Structure
+- [➡️ PositionTransformers](http://localhost)
 - [🏭 The ResourceManager](http://localhost)
 : Using the ResourceManager
 
@@ -162,8 +163,6 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
 : Binding code to Lua
 - [🎮 Distribution](http://localhost)
 : Distributing a game made with ÖbEngine
-
- 
  
 ## 🔨 Using the Toolkit
 - [🔧 The Toolkit](https://github.com/Sygmei/ObEngine/wiki/The-Toolkit) : 
