@@ -20,13 +20,13 @@ Now you should be able to create a collider by right clicking anywhere on the sc
 
 That's it ! Now you have the simpliest possible Collider : A Triangle ! 
 
-If you delete a point from a triangle it will disappear as a Collider should ALWAYS has 3 points or more !
+When selecting a Collider (By clicking on any of its points), the colors will change, the point in the middle (known as Centroid) will go blue and one of the point of the Collider (The point at index 0) will go green.
+
+![SelectingCollider](https://raw.githubusercontent.com/Sygmei/ObWiki/master/GettingStarted/selectingcollider.png)
 
 What about moving that cute little triangle ? That's really simple ! Just click and hold the left mouse button on the orange point in the collider and move the cursor around ! 
 
 ![MovingCollider](https://raw.githubusercontent.com/Sygmei/ObWiki/master/GettingStarted/movingcollider.gif)
-
-When selecting a Collider (By clicking on any of its points), the colors will change, the point in the middle (known as Centroid) will go blue and one of the point of the Collider (The point at index 0) will go green.
 
 Now you moved your Collider you wonder "Yeah triangles are cool, but can I have a square ? A pentagon ? AN OCTOGON MAYBE ?"
 
@@ -39,5 +39,7 @@ You can also move any of the collider points by left-clicking, holding the left 
 ![CreatingPoints](https://raw.githubusercontent.com/Sygmei/ObWiki/master/GettingStarted/creatingcolliderpoint.gif)
 
 To delete a Point, click and hold it (as if you were about to move it) and press "Delete" button.
+
+If you delete a point from a triangle it will disappear as a Collider should ALWAYS has 3 points or more !
 
 To delete an entire collider, do the same with the centroid point (the blue one).
