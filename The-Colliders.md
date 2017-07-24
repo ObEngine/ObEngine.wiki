@@ -43,3 +43,5 @@ To delete a Point, click and hold it (as if you were about to move it) and press
 If you delete a point from a triangle it will disappear as a Collider should ALWAYS has 3 points or more !
 
 To delete an entire collider, do the same with the centroid point (the blue one).
+
+Now you know how to manipulate Colliders, let's learn how to do some precise edition using the [EditorGrid](https://github.com/Sygmei/ObEngine/wiki/EditorGrid) !
