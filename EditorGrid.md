@@ -21,3 +21,7 @@ Here are the Actions to use with the Grid :
 | `MagnetizeCursor` | Sets the Cursor position to the closest grid's intersection position |
 | `ToggleGrid` | Enables or disables the Grid |
 | `ToggleGridSnap` | Enables or disables automatic Cursor to Grid Snapping |
+
+Congratulations, you're a true GridMaster !
+
+True business begins now with the [GameObjects](https://github.com/Sygmei/ObEngine/wiki/GameObjects) !
