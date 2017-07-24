@@ -14,10 +14,10 @@ Here are the Actions to use with the Grid :
 
 | Action | Description |
 | ------ | ----------- |
-| `MagnetizeLeft` | Desc |
-| `MagnetizeRight` | Desc |
-| `MagnetizeUp` | Desc |
-| `MagnetizeDown` | Desc |
-| `?` | Desc |
-| `ToggleGrid` | Desc |
-| `ToggleGridSnap` | Desc |
+| `MagnetizeLeft` | Moves the Cursor to the grid's intersection at the left of the current one |
+| `MagnetizeRight` | Moves the Cursor to the grid's intersection at the right of the current one |
+| `MagnetizeUp` | Moves the Cursor to the grid's intersection at the top of the current one |
+| `MagnetizeDown` | Moves the Cursor to the grid's intersection at the bottom of the current one |
+| `MagnetizeCursor` | Sets the Cursor position to the closest grid's intersection position |
+| `ToggleGrid` | Enables or disables the Grid |
+| `ToggleGridSnap` | Enables or disables automatic Cursor to Grid Snapping |
