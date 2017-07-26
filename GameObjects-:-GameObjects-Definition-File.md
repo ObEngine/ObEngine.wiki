@@ -50,7 +50,7 @@ SampleObject:
 
 Using multiple composants obviously works too : 
 
-```yaml
+```qml
 SampleObject:
     Collider:
         unit:Unit<WorldUnits>()
