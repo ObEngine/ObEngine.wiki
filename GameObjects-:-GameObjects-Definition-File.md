@@ -14,7 +14,7 @@ The location of that file must be : `Data/GameObjects/SampleObject/SampleObject.
 
 There is currently 4 components available for GameObjects : 
 
-```yaml
+```qml
 (A)nimator Component :
     String (path) : Path to the Animator root directory
     String (default) : Default Animation Key
@@ -41,7 +41,7 @@ There is currently 4 components available for GameObjects :
 
 For example if you want an object with only a Script component, it could look like that : 
 
-```yaml
+```qml
 SampleObject:
     Script:
         source:"Data/GameObjects/SampleObject/SampleObject.lua"
