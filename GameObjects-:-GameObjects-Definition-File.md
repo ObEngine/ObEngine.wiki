@@ -65,3 +65,5 @@ SampleObject:
                  "Data/GameObjects/SampleObject/SampleColor.lua"]
         priority:2
 ```
+
+Let's now see what GameObject Requirements are ! [GameObjects Requirements](https://github.com/Sygmei/ObEngine/wiki/GameObjects-:-GameObjects-requirements)
