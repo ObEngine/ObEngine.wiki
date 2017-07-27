@@ -21,3 +21,17 @@ Let's check the Triggers Parameters of these 4 Local Triggers we already saw :
 | Update | `dt` |
 | Save | |
 | Delete | |
+
+While Save and Delete doesn't take any parameters, Update takes one parameter named "dt" which is the DeltaTime (We will learn what is DeltaTime in a future chapter don't worry).
+
+But the most interesting one here is obviously the Init Trigger, what does `Dynamic Parameters` means ?
+
+Well, the Init trigger works like a constructor, it's up to you to choose what do you want to ask for Constructor Parameters !
+
+Let's imagine we have a `Sum` GameObject, the code could looks like that : 
+
+```lua
+function Local.Init(number1, number2)
+    print(number1 + number2);
+end
+```
