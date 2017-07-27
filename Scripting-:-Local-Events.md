@@ -20,5 +20,5 @@ Let's check the Triggers Parameters of these 4 Local Triggers we already saw :
 | Init | `Dynamic Parameters` |
 
 <dl>
-  <p color="red"><b>Hello</b></p>
+  <p style="color:blue;"><b>Hello</b></p>
 </dl>
