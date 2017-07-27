@@ -18,7 +18,6 @@ Let's check the Triggers Parameters of these 4 Local Triggers we already saw :
 | Trigger | Parameters |
 | ------- | ---------- |
 | Init | `Dynamic Parameters` |
-
-<dl>
-  <p style="color:blue;"><b>Hello</b></p>
-</dl>
+| Update | `dt` |
+| Save | |
+| Delete | |
