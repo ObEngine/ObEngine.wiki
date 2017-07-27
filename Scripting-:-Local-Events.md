@@ -35,3 +35,13 @@ function Local.Init(number1, number2)
     print(number1 + number2);
 end
 ```
+
+But where will we pass those parameters ?
+
+You might have guess ! It's directly linked to this chapter of the guide : [GameObject Requirements](https://github.com/Sygmei/ObEngine/wiki/GameObjects-:-GameObjects-requirements)
+
+There is actually two ways to pass those parameters : 
+- Using the Requirements statically (In a map file / vili file)
+- Passing them dynamically by exposing the Local.Init <REVISION>
+
+We will come back a bit later on those Triggers in a later chapter as it's a bit complicated, let's come back to something more simple : [Accessing GameObject Components](https://github.com/Sygmei/ObEngine/wiki/Scripting-:-Access-Components)
