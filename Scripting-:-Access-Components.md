@@ -9,3 +9,9 @@ Now it's time to learn how to access and use them in Lua !
 | Collider | `This:Collider()` | [Collider API](http://obengine.io/doc/classobe_1_1_collision_1_1_polygonal_collider.html) |
 | LevelSprite | `This:LevelSprite()` | [LevelSprite API](http://obengine.io/doc/classobe_1_1_graphics_1_1_level_sprite.html) |
 | Script | `This:State()` | No exposed API |
+
+For example if you want to change the Animation Key : 
+
+```lua
+This:Animator():setKey("Idle_Right");
+```
