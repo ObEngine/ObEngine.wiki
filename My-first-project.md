@@ -10,27 +10,27 @@ First of all, to start the Toolkit, open a terminal (or cmd on Windows), go to t
 
 It will open a little graphical console window looking like that : 
 
-![Toolkit](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Toolkit/toolkit.PNG)
+![Toolkit](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Toolkit/toolkit.png)
 
 Click on the input textbox (at the bottom) and type the following command : 
 
-`workspace create MyFirstProject`
+`workspace create MyProject`
 
-![CreateWorkspace](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Toolkit/newworkspace.PNG)
+![CreateWorkspace](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Toolkit/toolkitcreate.png)
 
 If everything went fine, it should display the following text : 
 
-`Workspace 'MyFirstProject' has been successfully created`
+`Workspace 'MyProject' has been successfully created`
 
 Now you created your Project it's time to tell the engine you want to work on it using this command : 
 
-`workspace use MyFirstProject`
+`workspace mount MyProject`
 
 Once again, it should display the following success message : 
 
-`Workspace 'MyFirstProject' has been successfully mounted`
+`Workspace 'MyProject' has been successfully mounted`
 
-![UseWorkspace](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Toolkit/useworkspace.PNG)
+![MountWorkspace](https://raw.githubusercontent.com/Sygmei/ObWiki/master/Toolkit/toolkitmount.png)
 
 That's all, you now have a working project :) 
 
