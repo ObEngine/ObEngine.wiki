@@ -8,7 +8,11 @@ You can configure the following Grid parameters :
 
 Those parameters are editable in the "Settings" tab of the Editor Menu.
 
+![Settings](https://raw.githubusercontent.com/Sygmei/ObWiki/master/GettingStarted/grid.png)
+
 The EditorGrid is not visible by default, you can toggle it in the Settings Tab or by pressing the "ToggleGrid" key (if bound).
+
+![Grid](https://raw.githubusercontent.com/Sygmei/ObWiki/master/GettingStarted/displaygrid.png)
 
 Here are the Actions to use with the Grid : 
 
