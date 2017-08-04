@@ -15,3 +15,7 @@ For example if you want to change the Animation Key :
 ```lua
 This:Animator():setKey("Idle_Right");
 ```
+
+This is as simple as that !
+
+Now it's time to learn about [Requirements and Parameters](https://github.com/Sygmei/ObEngine/wiki/Scripting-:-Requirements-and-parameters)
