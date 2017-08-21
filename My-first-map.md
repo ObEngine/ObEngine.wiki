@@ -1,4 +1,4 @@
-Mow you have created your project it's time to create a level !
+Now you have created your project it's time to create a level !
 
 A level is where you can put your sprites, your colliders, your objects and scripts all together to make a game !
 
