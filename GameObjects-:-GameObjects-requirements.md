@@ -75,7 +75,7 @@ The `Requires` ComplexNode in the map.vili file in the map editor will be update
 
 You might have noticed something with the previous GameObject creation method : It can't pass parameters that aren't strings, numbers or tables. That's where creating GameObject programmatically shines ! You can pass parameters of any kinds !
 
-Here's a little sample script that can creates a GameObject programmatically : 
+Here's a little sample script that shows how to create a GameObject programmatically : 
 
 ```lua
 -- "MyObject" is the type of the GameObject
