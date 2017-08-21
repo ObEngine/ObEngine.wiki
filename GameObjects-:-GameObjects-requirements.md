@@ -68,3 +68,5 @@ The following map file with then build a "MyObject" GameObject and use the follo
 ```lua
 Local.Init("IdOfMyObject", 34, 66, { r = 116, g = 220, b = 54 });
 ```
+
+The `Requires` ComplexNode in the map.vili file in the map editor will be updated if you save the map. It will store the `Object.Save` result in the `Requires` ComplexNode.
