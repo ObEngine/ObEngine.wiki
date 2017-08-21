@@ -58,7 +58,7 @@ Here is a Vili to Lua translation array :
 | ---- | --- |
 | ComplexNode | table |
 | ArrayNode | table |
-| DataNode<Int> | number |
-| DataNode<Float> | number |
-| DataNode<String> | string |
-| DataNode<Bool> | boolean |
+| DataNode\<Int\> | number |
+| DataNode\<Float\> | number |
+| DataNode\<String\> | string |
+| DataNode\<Bool\> | boolean |
