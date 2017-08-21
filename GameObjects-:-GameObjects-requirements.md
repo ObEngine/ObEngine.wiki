@@ -70,3 +70,20 @@ Local.Init("IdOfMyObject", 34, 66, { r = 116, g = 220, b = 54 });
 ```
 
 The `Requires` ComplexNode in the map.vili file in the map editor will be updated if you save the map. It will store the `Object.Save` result in the `Requires` ComplexNode.
+
+# Programmatically
+
+You might have noticed something with the previous GameObject creation method : It can't pass parameters that aren't strings, numbers or tables. That's where creating GameObject programmatically shines ! You can pass parameters of any kinds !
+
+Here's a little sample script that can creates a GameObject programmatically : 
+
+```lua
+local myObject = Scene:createGameObject("idOfMyObject", "MyObject"); -- "MyObject" is the type of the GameObject
+myObject:sendInitArg("id", "IdOfMyObject");
+myObject:sendInitArg("number1", 34);
+myObject:sendInitArg("number2", 66);
+myObject:sendInitArg("color", { r = 116, g = 220, b = 54 });
+myObject:initialize();
+```
+
+That will give the exact same result than the previous method !
