@@ -11,12 +11,41 @@ But to summarize, Local.Init is just a GameObject constructor that can takes as 
 
 For the following examples we will use this sample GameObject as reference : 
 
+`MyObject.lua`
+
 ```lua
-function Local.Init(id, filename, color)
+function Local.Init(id, number1, number2, color)
     print("My id is :", id);
+    print("Sum of the two numbers :", number1 + number2);
+    print("Color is : ", color.r, color.g, color.b);
 end
 ```
 
 # Using the map file
 
-The map file (.map.vili file) can holds contained GameObjects' requirements, here's a little example
+The map file (.map.vili file) can holds contained GameObjects' requirements, here's a little example : 
+
+```yaml
+Include (Obe);
+Flag (Map);
+Flag (Lock);
+
+Meta:
+    name:"myMap"
+
+View:
+    size:1
+    pos:Vector2<WorldUnits>(0, 0)
+
+LevelObjects:
+    myObject:
+        type:"MyObject"
+        Requires:
+            id:"IdOfMyObject"
+            number1:34
+            number2:66
+            color:
+                r:116
+                g:220
+                b:54
+```
