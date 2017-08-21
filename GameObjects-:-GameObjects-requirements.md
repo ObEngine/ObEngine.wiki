@@ -78,7 +78,8 @@ You might have noticed something with the previous GameObject creation method : 
 Here's a little sample script that can creates a GameObject programmatically : 
 
 ```lua
-local myObject = Scene:createGameObject("idOfMyObject", "MyObject"); -- "MyObject" is the type of the GameObject
+-- "MyObject" is the type of the GameObject
+local myObject = Scene:createGameObject("idOfMyObject", "MyObject");
 myObject:sendInitArg("id", "IdOfMyObject");
 myObject:sendInitArg("number1", 34);
 myObject:sendInitArg("number2", 66);
