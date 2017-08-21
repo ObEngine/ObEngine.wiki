@@ -23,7 +23,7 @@ end
 
 # Using the map file
 
-The map file (.map.vili file) can holds contained GameObjects' requirements, here's a little example : 
+The map file (map.vili file) can holds contained GameObjects' requirements, here's a little example : 
 
 ```yaml
 Include (Obe);
@@ -49,3 +49,16 @@ LevelObjects:
                 g:220
                 b:54
 ```
+
+The interesting part is the `Requires` ComplexNode that holds all of the MyObject parameters.
+
+Here is a Vili to Lua translation array : 
+
+| Vili | Lua |
+| ---- | --- |
+| ComplexNode | table |
+| ArrayNode | table |
+| DataNode<Int> | number |
+| DataNode<Float> | number |
+| DataNode<String> | string |
+| DataNode<Bool> | boolean |
