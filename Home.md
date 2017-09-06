@@ -184,7 +184,7 @@ Using the Toolkit commands
 : Build ÖbEngine yourself !
 - [❓ F.A.Q](http://localhost)
 : Frequently Asked Questions
-- [💾 License](http://localhost)
+- [💾 License](https://github.com/Sygmei/ObEngine/wiki/License)
 : ÖbEngine's license
 - [🆘 Contributing](https://github.com/Sygmei/ObEngine/blob/master/CONTRIBUTING.md)
 : Contributing to ÖbEngine
