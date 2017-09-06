@@ -38,16 +38,17 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
 : Some basic required Lua knowledge
   - [🖊 Local Events](https://github.com/Sygmei/ObEngine/wiki/Scripting-:-Local-Events)
 : Local GameObject events
+  - [🖊 Global Events](https://localhost)
   - [🖊 Access Components](https://github.com/Sygmei/ObEngine/wiki/Scripting-:-Access-Components)
 : Access the Components of the GameObjects
   - [🖊 Requirements and parameters](https://github.com/Sygmei/ObEngine/wiki/Scripting-:-Requirements-and-parameters)
 : Access the requirements values !
-  - [🖊 Imports and Hooks](https://github.com/Sygmei/ObEngine/wiki/Scripting-:-Import-and-Hooks)
-: Import code and hooks from C++
+  - [🖊 ObEngine API](https://localhost)
+: Use the ObEngine API
 - [📜 Read the Docs](https://github.com/Sygmei/ObEngine/wiki/Read-the-Docs)
 : Read docs to learn more about the engine
-- [👨‍💻 Debugging](https://github.com/Sygmei/ObEngine/wiki/Debugging)
-: Kill all the bugs !
+- [⌨️ Keyboard and Actions](http://localhost)
+: Using the Keyboard and binding keys to Actions
 - [🔉 Sounds and Musics](https://github.com/Sygmei/ObEngine/wiki/Sounds-and-Musics)
 : Add some sounds and musics to your game
 - [🗄 Vili Format](https://github.com/Sygmei/ObEngine/wiki/Vili-Format)
@@ -67,6 +68,8 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
 
 ## 😨 Getting further
 
+- [👨‍💻 Debugging](https://github.com/Sygmei/ObEngine/wiki/Debugging)
+: Kill all the bugs !
 - [📽 Animations](http://localhost)
 : Add life in your game with Animations
   - [📽 Animation Files](http://localhost)
@@ -77,18 +80,20 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
 : Synchronize your game and your animations with callbacks
   - [📽 Animator](http://localhost)
 : Manage all your animations with an Animator
-- [✂️ Using Utils](http://localhost)
-: Learn how to use ÖbEngine various functions
 - [⌚️ Manipulating Time](http://localhost)
 : Manipulate Time in the Engine
   - [⌚️ TimeUtils](http://localhost)
 : Discover various Time functions
-  - [⌚️ Chronometer and FramerateCounter](http://localhost)
+  - [⌚️ Chronometer, TimeCheck and FramerateCounter](http://localhost)
 : Use Chronometer and FramerateCounter
   - [⌚️ FramerateManager](http://localhost)
 : Manage DeltaTime and more with the FramerateManager
 - [🎨 Using the Canvas](http://localhost)
 : Draw stuff using the Canvas !
+- [🔗 SceneNodes](http://localhost)
+: Link Scene elements together with SceneNodes
+- [🚋 Trajectories](http://localhost)
+: Moving your objects with Trajectories
 - [🔫 Triggers](http://localhost)
 : Learn more about the triggers
   - [🔫 Triggers](http://localhost)
@@ -105,8 +110,6 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
 : Joining an existing TriggerGroup
 - [🖱 Cursor and Constraints](http://localhost)
 : Using the Cursor
-- [⌨️ Keyboard and Actions](http://localhost)
-: Using the Keyboard and binding keys to Actions
 - [📁 Mounting and Paths](http://localhost)
 : Everything about Mounting and Paths
   - [📁 Mount.vili](http://localhost)
@@ -129,12 +132,12 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
 
 ## 😭 Advanced knowledge
 
+- [♻️ Lua Environments](http://localhost)
+: Learn the truth about Lua Environments 
+- [⚙️ Vili and Lua](http://localhost)
+: Learn how to pass data from one to another
 - [📏 Advanced Transform](http://localhost)
 : Advanced knowledge on Transform
-- [🚋 Trajectories](http://localhost)
-: Moving your objects with Trajectories
-  - [🚋 Create your owns](http://localhost)
-: Create your own Trajectories
 - [🗄 Advanced Vili](http://localhost)
 : Discover more about Vili
   - [🗄 Visibility](http://localhost)
@@ -159,6 +162,8 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
 : Create your own Package and distribute them
 - [👷 Extending ÖbEngine](http://localhost)
 : Add your own code to ÖbEngine
+- [🔌 Plugins for ObEngine](http://localhost)
+: Create your very own plugins for ObEngine 
 - [📎 Binding to Lua](http://localhost)
 : Binding code to Lua
 - [🎮 Distribution](http://localhost)
