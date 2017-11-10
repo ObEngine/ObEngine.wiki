@@ -28,11 +28,12 @@ There is currently 4 components available for GameObjects :
     String or List<String> (accept) : All the tags the Collider will detect (Excluding all others)
 (L)evelSprite Component :
     String (path) : If Animator Component not used, path of the image used
-    String (position) : Either "absolute" or "relative" (Linked or not to Collider Component position)
+    Template:Rect<?> (rect) : Rect of the LevelSprite containing x, y, width, height
     Int (layer) : Layer of the LevelSprite
     Int (z-depth) : Z-depth of the LevelSprite
     Float (rotation) : Rotation of the LevelSprite
-    <REVISION> Rect
+    String (xTransform) : Position Transformer for the x Coordinate (Position, Camera or Parallax)
+    String (yTransform) : Position Transformer for the y Coordinate (Position, Camera or Parallax)
 (S)cript Component :
     Int (priority) : Priority of script execution (Biggest is first executed)
     String (source) : Source code of the GameObject to load (It's a path to a .lua file)
