@@ -19,7 +19,7 @@ There is currently 4 components available for GameObjects :
     String (path) : Path to the Animator root directory
     String (default) : Default Animation Key
 (C)ollider Component :
-    Unit<?> (unit) : Unit of all the points of the polygon Collider
+    Template:Unit<?> (unit) : Unit of all the points of the polygon Collider
     List<Float> (points) : All the points position of the polygon Collider
         (For example, [1, 2, 3, 4, 5, 6] means 3 points at (1, 2), (3, 4) and (5, 6))
     String (tag) : Tag of the Collider
