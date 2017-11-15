@@ -88,7 +88,7 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
 : Use Chronometer and FramerateCounter
   - [⌚️ FramerateManager](http://localhost)
 : Manage DeltaTime and more with the FramerateManager
-- [🎨 Using the Canvas](http://localhost)
+- [🎨 Using the Canvas](https://github.com/Sygmei/ObEngine/wiki/Using-the-Canvas)
 : Draw stuff using the Canvas !
 - [🔗 SceneNodes](http://localhost)
 : Link Scene elements together with SceneNodes
