@@ -40,3 +40,30 @@ Don't forget that the file is being streamed and must stay available during play
 
 Also the Music class has a :getDuration() method that is not available on Sound class.
 
+## Playback control
+
+You can control the playback for Sound and Music class with the following methods : 
+
+```lua
+-- sound.ogg is a 5 seconds sound file
+local sound = obe.Sound("sound.ogg"); -- Works exactly the same with obe.Music class
+sound:play(); -- Starts the sound playback
+print(sound:getStatus()); -- Displays "Play"
+sleep(2); -- This method doesn't actually exists but here it pauses script execution for 2 seconds
+sound:pause(); -- Pauses the sound at ~2 seconds
+print(sound:getStatus()); -- Displays "Pause"
+sound:play(); -- Resumes the playback at ~2 seconds
+sound:stop(); -- Stops the sound playback
+print(sound:getStatus()); -- Displays "Stop"
+sound:play(); -- Plays the sound at 0 seconds
+sound:setPlayingOffset(obe.Seconds(4)); -- Sets playing offset at 4 seconds
+sleep(1); -- Sound is now over
+sound:setLooping(true); -- Sound will now loop
+sound:play();
+sleep(10); -- Sound will play twice during those 10 seconds
+sound:stop();
+```
+
+## Volume control
+
+
