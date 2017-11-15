@@ -49,7 +49,7 @@ You can control the playback for Sound and Music class with the following method
 local sound = obe.Sound("sound.ogg"); -- Works exactly the same with obe.Music class
 sound:play(); -- Starts the sound playback
 print(sound:getStatus()); -- Displays "Play"
-sleep(2); -- This method doesn't actually exists but here it pauses script execution for 2 seconds
+sleep(2); -- This method doesn't actually exists !
 sound:pause(); -- Pauses the sound at ~2 seconds
 print(sound:getStatus()); -- Displays "Pause"
 sound:play(); -- Resumes the playback at ~2 seconds
@@ -64,6 +64,19 @@ sleep(10); -- Sound will play twice during those 10 seconds
 sound:stop();
 ```
 
-## Volume control
+## Volume and pitch control
 
+You can control the volume and the pitch of the Sound / Music using the following methods : 
 
+```lua
+local sound = obe.Sound("sound.ogg");
+sound:play(); -- Default volume is 100% and default pitch is 1.0
+sound:setVolume(50); -- Set volume to 50%
+print(sound:getVolume()); -- Displays "50"
+sound:setVolume(10); -- Set volume to 10%
+sound:setVolume(100); -- Set volume back to 100%
+sound:setPitch(2); -- Set pitch to 2 (2x more acute than normal pitch)
+print(sound:getPitch()); -- Displays "2"
+sound:setPitch(0.5); -- Set pitch to 0.5 (2x more grave than normal pitch)
+sound:setPitch(1); -- Set pitch back to 1 (Normal pitch)
+```
