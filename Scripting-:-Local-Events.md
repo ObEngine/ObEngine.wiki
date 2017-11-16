@@ -1,6 +1,6 @@
 ❗️ This part of the guide will use a feature we didn't see yet ❗️ 
 
-But don't worry, I'll try by best to explain the concept in a simple way.
+But don't worry, I'll try my best to explain the concept in a simple way.
 
 Each GameObject Script Component does have 4 default Local Triggers which are the following ones : 
 
