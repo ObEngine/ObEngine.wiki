@@ -67,4 +67,4 @@ SampleObject:
         priority:2
 ```
 
-Let's now see what GameObject Requirements are ! [GameObjects Requirements](https://github.com/Sygmei/ObEngine/wiki/GameObjects-:-GameObjects-requirements)
+Let's now see how you can [add GameObjects to a Scene](https://github.com/Sygmei/ObEngine/wiki/GameObjects-:-Add-GameObjects-on-map)
