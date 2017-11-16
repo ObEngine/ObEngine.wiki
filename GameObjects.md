@@ -8,10 +8,10 @@ It's the third kind of element that can be on a map after the LevelSprites and t
 
 Define GameObjects and their Components
 
-## [🤖 GameObjects Requirements](https://github.com/Sygmei/ObEngine/wiki/GameObjects-:-GameObjects-requirements)
-
-Define Requirements for your Objects
-
 ## [🤖 Add GameObjects on map](https://github.com/Sygmei/ObEngine/wiki/GameObjects-:-Add-GameObjects-on-map)
 
 Add your GameObjects on the map
+
+## [🤖 GameObjects Requirements](https://github.com/Sygmei/ObEngine/wiki/GameObjects-:-GameObjects-requirements)
+
+Define Requirements for your Objects
