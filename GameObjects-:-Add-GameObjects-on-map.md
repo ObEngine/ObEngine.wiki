@@ -12,8 +12,6 @@ Just start the LevelEditor, go to the Editor Menu in "Objects" tab. You'll see a
 
 Just click on the GameObject to add it to the Scene.
 
-If you need to pass some parameters to the GameObject, just check the next chapter to see how to use the [GameObject Builder Form](https://github.com/Sygmei/ObEngine/wiki/GameObjects-:-GameObjects-requirements).
-
 ## By modifying the .map.vili file
 
 In .map.vili files you have a dedicated section to add GameObjects, without any surprises the section is called "GameObjects".
@@ -28,4 +26,19 @@ GameObjects:
         type:"MyObject"
 ```
 
+The example above will create two different GameObjects of the same type : "MyObject".
+
 ## Programatically from a GameScript or another GameObject
+
+The last way to add a GameObject to a Scene is using the Scene API.
+
+```lua
+Scene:createGameObject("MyObject"); -- Will generate a random GameObject id
+Scene:createGameObject("MyObject", "idOfObject"); -- Specify an id for the new GameObject
+```
+
+___
+
+As you can see, adding a GameObject to the Scene is quite easy !
+
+Now it's time to learn how to pass parameters to those newly created GameObjects : [Next Chapter](https://github.com/Sygmei/ObEngine/wiki/GameObjects-:-GameObjects-requirements)
