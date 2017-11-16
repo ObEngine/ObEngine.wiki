@@ -10,6 +10,8 @@ Just start the LevelEditor, go to the Editor Menu in "Objects" tab. You'll see a
 
 ![GameObject](https://raw.githubusercontent.com/Sygmei/ObWiki/master/GettingStarted/objects.png)
 
+Just click on the GameObject to add it to the Scene.
+
 ## By modifying the .map.vili file
 
 ## Programatically from a GameScript or another GameObject
