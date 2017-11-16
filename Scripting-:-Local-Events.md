@@ -4,12 +4,11 @@ But don't worry, I'll try my best to explain the concept in a simple way.
 
 Each GameObject Script Component does have 4 default Local Triggers which are the following ones : 
 
-| Trigger | Description | Permanent |
-| ------- | ----------- | --------- |
-| Init | Called when the GameObject is being created | No |
-| Update | Called at every update in the Game Loop | Yes |
-| Save | Called when the GameObject is being dumped | No |
-| Delete | Called when the GameObject is deleted | No |
+| Trigger | Description |
+| ------- | ----------- |
+| Init | Called when the GameObject is being created |
+| Update | Called at every update in the Game Loop |
+| Delete | Called when the GameObject is deleted |
 
 > Of course you can use more Local Triggers using GameObject extensions (and we will see that later) or create your own Local Triggers !
 
@@ -19,7 +18,6 @@ Let's check the Triggers Parameters of these 4 Local Triggers we already saw :
 | ------- | ---------- |
 | Init | `Dynamic Parameters` |
 | Update | `dt` |
-| Save | |
 | Delete | |
 
 While Save and Delete doesn't take any parameters, Update takes one parameter named "dt" which is the DeltaTime (We will learn what is DeltaTime in a future chapter don't worry).
