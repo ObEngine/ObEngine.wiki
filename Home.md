@@ -28,10 +28,10 @@ Fine ! That's what this Wiki is for, take your time and enjoy !
 : Add dynamic objects on your map !
   - [🤖 GameObjects Definition File](https://github.com/Sygmei/ObEngine/wiki/GameObjects-:-GameObjects-Definition-File)
 : Define GameObjects and their Components
-  - [🤖 GameObjects Requirements](https://github.com/Sygmei/ObEngine/wiki/GameObjects-:-GameObjects-requirements)
-: Define Requirements for your Objects
   - [🤖 Add GameObjects on map](https://github.com/Sygmei/ObEngine/wiki/GameObjects-:-Add-GameObjects-on-map)
 : Add your GameObjects on the map
+  - [🤖 GameObjects Requirements](https://github.com/Sygmei/ObEngine/wiki/GameObjects-:-GameObjects-requirements)
+: Define Requirements for your Objects
 - [🖊 Scripting](https://github.com/Sygmei/ObEngine/wiki/Scripting)
 : Learn how to script in ÖbEngine
   - [🖊 Some basic Lua](https://github.com/Sygmei/ObEngine/wiki/Scripting-:-Some-Basic-Lua)
