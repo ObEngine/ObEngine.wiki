@@ -11,6 +11,7 @@ Just start the LevelEditor, go to the Editor Menu in "Objects" tab. You'll see a
 ![GameObject](https://raw.githubusercontent.com/Sygmei/ObWiki/master/GettingStarted/objects.png)
 
 Just click on the GameObject to add it to the Scene.
+
 If you need to pass some parameters to the GameObject, just check again the previous chapter to see how to use the [GameObject Builder Form](https://github.com/Sygmei/ObEngine/wiki/GameObjects-:-GameObjects-requirements).
 
 ## By modifying the .map.vili file
