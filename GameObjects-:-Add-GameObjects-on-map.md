@@ -1,1 +1,15 @@
-# In construction 👷 🏗 
+Now you have create GameObjects, it would be great to add them on the map !
+
+There is basically three different ways to add a GameObject on a Scene : 
+
+## Using the LevelEditor
+
+This one is probably the most common and simple way to add a GameObject to a map.
+
+Just start the LevelEditor, go to the Editor Menu in "Objects" tab. You'll see a list of all GameObjects available in your Workspace : 
+
+![GameObject](https://raw.githubusercontent.com/Sygmei/ObWiki/master/GettingStarted/objects.png)
+
+## By modifying the .map.vili file
+
+## Programatically from a GameScript or another GameObject
