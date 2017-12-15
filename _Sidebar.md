@@ -8,13 +8,14 @@
 - [📏 Project Structure](https://github.com/Sygmei/ObEngine/wiki/Project-Structure)
 - [🖼 LevelSprites](https://github.com/Sygmei/ObEngine/wiki/The-LevelSprites)
 - [📐 Colliders](https://github.com/Sygmei/ObEngine/wiki/The-Colliders)
-- [🔳 EditorGrid](http://localhost)
-- [🤖 GameObjects](http://localhost)
-- [🖊 Scripting](http://localhost)
-- [📜 Read the Docs](http://localhost)
+- [🔳 EditorGrid](https://github.com/Sygmei/ObEngine/wiki/EditorGrid)
+- [🤖 GameObjects](https://github.com/Sygmei/ObEngine/wiki/GameObjects)
+- [🖊 Scripting](https://github.com/Sygmei/ObEngine/wiki/Scripting)
+- [📜 Read the Docs](https://github.com/Sygmei/ObEngine/wiki/Read-the-Docs)
+- [⌨️ Keyboard and Actions](http://localhost)
 - [👨‍💻 Debugging](http://localhost)
-- [🔉 Sounds and Musics](http://localhost)
-- [🗄 Vili Format](http://localhost)
+- [🔉 Sounds and Musics](https://github.com/Sygmei/ObEngine/wiki/Sounds-and-Musics)
+- [🗄 Vili Format](https://github.com/Sygmei/ObEngine/wiki/Vili-Format)
 
 ## 😨 Getting further
 
