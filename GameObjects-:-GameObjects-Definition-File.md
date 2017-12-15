@@ -67,4 +67,18 @@ SampleObject:
         priority:2
 ```
 
+As you can see, it's a bit complicated to create object by hand, that's why the Toolkit can helps a lot !
+
+Type the following command in the toolkit : 
+
+`object create ObjectName CLAS`
+
+The "CLAS" part is the list of the components you want to use in your GameObject : 
+- C for Collider
+- L for LevelSprite
+- A for Animator
+- S for Script
+
+Add or remove those letters to add / remove components in the GODF !
+
 Let's now see how you can [add GameObjects to a Scene](https://github.com/Sygmei/ObEngine/wiki/GameObjects-:-Add-GameObjects-on-map)
