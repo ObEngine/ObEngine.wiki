@@ -63,7 +63,7 @@ Here is a Vili to Lua translation array :
 | DataNode\<String\> | string |
 | DataNode\<Bool\> | boolean |
 
-The following map file with then build a "MyObject" GameObject and use the following `Local.Init` call : 
+The following map file will then build a "MyObject" GameObject using the following `Local.Init` call : 
 
 ```lua
 Local.Init("IdOfMyObject", 34, 66, { r = 116, g = 220, b = 54 });
