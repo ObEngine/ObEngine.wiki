@@ -1,7 +1,7 @@
 # ÖbEngine Wiki
 [🏠 Home](https://github.com/Sygmei/ObEngine/wiki)
 
-[:road: Road to 1.0](https://github.com/Sygmei/ObEngine/wiki/Road-to-1.0)
+[:light_rail: Road to 1.0](https://github.com/Sygmei/ObEngine/wiki/Road-to-1.0)
 
 ## 🏁 Getting started
 
