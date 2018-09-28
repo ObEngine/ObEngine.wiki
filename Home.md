@@ -10,6 +10,8 @@ Want to learn how to use it ?
 
 Fine ! That's what this Wiki is for, take your time and enjoy !
 
+Road to 1.0 : https://github.com/Sygmei/ObEngine/wiki/Road-to-1.0
+
 ## 🏁 Getting started
 
 - [🖊 My first project](https://github.com/Sygmei/ObEngine/wiki/My-first-project)
