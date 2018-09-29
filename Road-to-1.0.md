@@ -1,7 +1,7 @@
 This page will list all things to do before ÖbEngine reaches version 1.0 (stable).
 
 :hammer: Build system tasks : 
-- [ ] Cleaning all CMakeLists.txt
+- [x] Cleaning all CMakeLists.txt
 
 :file_folder: Engine files tasks : 
 - [ ] Add an embedded official font and remove Fonts/ folder
