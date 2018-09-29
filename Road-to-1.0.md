@@ -5,6 +5,7 @@ This page will list all things to do before ÖbEngine reaches version 1.0 (stabl
 
 :file_folder: Engine files tasks : 
 - [ ] Add an embedded official font and remove Fonts/ folder
+  - Issue : https://github.com/Sygmei/ObEngine/issues/153
 - [ ] Remove GUI folder (when Qt transition is over)
 - [ ] Remove Shaders folder
 
