@@ -16,6 +16,7 @@ This page will list all things to do before ÖbEngine reaches version 1.0 (stabl
 
 :3rd_place_medal: Third-party libraries tasks
 - [ ] Update dependencies
+  - [#154](https://github.com/Sygmei/ObEngine/issues/154)
 - [ ] Replace minizip + elzip with another modern compression format ?
 - [ ] Replace Vili with another data format ? :cry: (Or give Vili a nice lifting ?)
 
