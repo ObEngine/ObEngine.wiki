@@ -40,16 +40,16 @@ Road to 1.0 : https://github.com/Sygmei/ObEngine/wiki/Road-to-1.0
 : Some basic required Lua knowledge
   - [🖊 Local Events](https://github.com/Sygmei/ObEngine/wiki/Scripting-:-Local-Events)
 : Local GameObject events
-  - [🖊 Global Events](https://localhost)
+  - [🖊 Global Events](https://github.com/Sygmei/ObEngine/wiki/Not-available)
   - [🖊 Access Components](https://github.com/Sygmei/ObEngine/wiki/Scripting-:-Access-Components)
 : Access the Components of the GameObjects
   - [🖊 Requirements and parameters](https://github.com/Sygmei/ObEngine/wiki/Scripting-:-Requirements-and-parameters)
 : Access the requirements values !
-  - [🖊 ObEngine API](https://localhost)
+  - [🖊 ObEngine API](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Use the ObEngine API
 - [📜 Read the Docs](https://github.com/Sygmei/ObEngine/wiki/Read-the-Docs)
 : Read docs to learn more about the engine
-- [⌨️ Keyboard and Actions](http://localhost)
+- [⌨️ Keyboard and Actions](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Using the Keyboard and binding keys to Actions
 - [🔉 Sounds and Musics](https://github.com/Sygmei/ObEngine/wiki/Sounds-and-Musics)
 : Add some sounds and musics to your game
@@ -72,123 +72,123 @@ Road to 1.0 : https://github.com/Sygmei/ObEngine/wiki/Road-to-1.0
 
 - [👨‍💻 Debugging](https://github.com/Sygmei/ObEngine/wiki/Debugging)
 : Kill all the bugs !
-- [📽 Animations](http://localhost)
+- [📽 Animations](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Add life in your game with Animations
-  - [📽 Animation Files](http://localhost)
+  - [📽 Animation Files](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Writing and understanding Animation files
-  - [📽 Animation Commands](http://localhost)
+  - [📽 Animation Commands](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Make complex Animation with Animation commands
-  - [📽 Animation Callbacks](http://localhost)
+  - [📽 Animation Callbacks](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Synchronize your game and your animations with callbacks
-  - [📽 Animator](http://localhost)
+  - [📽 Animator](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Manage all your animations with an Animator
-- [⌚️ Manipulating Time](http://localhost)
+- [⌚️ Manipulating Time](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Manipulate Time in the Engine
-  - [⌚️ TimeUtils](http://localhost)
+  - [⌚️ TimeUtils](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Discover various Time functions
-  - [⌚️ Chronometer, TimeCheck and FramerateCounter](http://localhost)
+  - [⌚️ Chronometer, TimeCheck and FramerateCounter](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Use Chronometer and FramerateCounter
-  - [⌚️ FramerateManager](http://localhost)
+  - [⌚️ FramerateManager](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Manage DeltaTime and more with the FramerateManager
 - [🎨 Using the Canvas](https://github.com/Sygmei/ObEngine/wiki/Using-the-Canvas)
 : Draw stuff using the Canvas !
-- [🔗 SceneNodes](http://localhost)
+- [🔗 SceneNodes](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Link Scene elements together with SceneNodes
-- [🚋 Trajectories](http://localhost)
+- [🚋 Trajectories](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Moving your objects with Trajectories
-- [🔫 Triggers](http://localhost)
+- [🔫 Triggers](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Learn more about the triggers
-  - [🔫 Triggers](http://localhost)
+  - [🔫 Triggers](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : The simpliest Trigger class
-  - [🔫 TriggerGroup](http://localhost)
+  - [🔫 TriggerGroup](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Managing Triggers with TriggerGroup
-  - [🔫 TriggerDatabase](http://localhost)
+  - [🔫 TriggerDatabase](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Managing TriggerGroup with TriggerDatabase
-  - [🔫 TriggerDelay](http://localhost)
+  - [🔫 TriggerDelay](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Delaying Triggers
-  - [🔫 Managing a TriggerGroup](http://localhost)
+  - [🔫 Managing a TriggerGroup](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Creating and Managing a TriggerGroup
-  - [🔫 Joining a TriggerGroup](http://localhost)
+  - [🔫 Joining a TriggerGroup](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Joining an existing TriggerGroup
-- [🖱 Cursor and Constraints](http://localhost)
+- [🖱 Cursor and Constraints](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Using the Cursor
-- [📁 Mounting and Paths](http://localhost)
+- [📁 Mounting and Paths](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Everything about Mounting and Paths
-  - [📁 Mount.vili](http://localhost)
+  - [📁 Mount.vili](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : The most important file of the engine
-  - [📁 Path](http://localhost)
+  - [📁 Path](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Learn about how Paths are handled in ÖbEngine
-  - [📁 File Loaders](http://localhost)
+  - [📁 File Loaders](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Load files using Loaders
-- [👨‍🏭 Workspaces](http://localhost)
+- [👨‍🏭 Workspaces](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Learn more about Workspaces
-- [📏 Coordinates and Transform](http://localhost)
+- [📏 Coordinates and Transform](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : How Coordinates and Transforms works
-- [📷 Camera](http://localhost)
+- [📷 Camera](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Handle Camera(s)
-- [🗺 Map files](http://localhost)
+- [🗺 Map files](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Understand Map File Structure
-- [➡️ PositionTransformers](http://localhost)
-- [🏭 The ResourceManager](http://localhost)
+- [➡️ PositionTransformers](https://github.com/Sygmei/ObEngine/wiki/Not-available)
+- [🏭 The ResourceManager](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Using the ResourceManager
 
 ## 😭 Advanced knowledge
 
-- [♻️ Lua Environments](http://localhost)
+- [♻️ Lua Environments](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Learn the truth about Lua Environments 
-- [⚙️ Vili and Lua](http://localhost)
+- [⚙️ Vili and Lua](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Learn how to pass data from one to another
-- [📏 Advanced Transform](http://localhost)
+- [📏 Advanced Transform](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Advanced knowledge on Transform
-- [🗄 Advanced Vili](http://localhost)
+- [🗄 Advanced Vili](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Discover more about Vili
-  - [🗄 Visibility](http://localhost)
+  - [🗄 Visibility](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Attributes visibility
-  - [🗄 Flags](http://localhost)
+  - [🗄 Flags](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Using Vili Flags
-  - [🗄 Links](http://localhost)
+  - [🗄 Links](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : The LinkAttributes
-  - [🗄 Templates](http://localhost)
+  - [🗄 Templates](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Creating and Using Templates
-  - [🗄 Ranges](http://localhost)
+  - [🗄 Ranges](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Ranges in Vili
-  - [🗄 NodeIterator and NodeValidator](http://localhost)
+  - [🗄 NodeIterator and NodeValidator](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Advanced tasks with Vili nodes
-- [💀 Errors in ÖbEngine](http://localhost)
+- [💀 Errors in ÖbEngine](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Handling and creating errors in ÖbEngine
-- [📦 Packages and dependencies](http://localhost)
+- [📦 Packages and dependencies](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Install and create Packages
-  - [📦 Installing Packages](http://localhost)
+  - [📦 Installing Packages](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Install downloaded Packages
-  - [📦 Creating your own packages](http://localhost)
+  - [📦 Creating your own packages](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Create your own Package and distribute them
-- [👷 Extending ÖbEngine](http://localhost)
+- [👷 Extending ÖbEngine](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Add your own code to ÖbEngine
-- [🔌 Plugins for ObEngine](http://localhost)
+- [🔌 Plugins for ObEngine](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Create your very own plugins for ObEngine 
-- [📎 Binding to Lua](http://localhost)
+- [📎 Binding to Lua](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Binding code to Lua
-- [🎮 Distribution](http://localhost)
+- [🎮 Distribution](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Distributing a game made with ÖbEngine
  
 ## 🔨 Using the Toolkit
 - [🔧 The Toolkit](https://github.com/Sygmei/ObEngine/wiki/The-Toolkit) : 
 Using the Toolkit commands
-- [⬇️ Extending Toolkit](http://localhost)
+- [⬇️ Extending Toolkit](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Adding more commands to the Toolkit
-- [🛠 Your own commands](http://localhost)
+- [🛠 Your own commands](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Create your own commands
-- [⌨️ Autocompletion](http://localhost)
+- [⌨️ Autocompletion](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Add autocompletion to your custom commands
 
 ## 😉 Bonus
 - [🏗 Building ObEngine](https://github.com/Sygmei/ObEngine/wiki/Building-ObEngine)
 : Build ÖbEngine yourself !
-- [❓ F.A.Q](http://localhost)
+- [❓ F.A.Q](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Frequently Asked Questions
 - [💾 License](https://github.com/Sygmei/ObEngine/wiki/License)
 : ÖbEngine's license
 - [🆘 Contributing](https://github.com/Sygmei/ObEngine/blob/master/CONTRIBUTING.md)
 : Contributing to ÖbEngine
-- [🎢 Roadmap](http://localhost)
+- [🎢 Roadmap](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : ÖbEngine's Roadmap
