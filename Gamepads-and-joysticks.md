@@ -1,4 +1,5 @@
 Gamepads are considered as "standard" input in ÖbEngine, they can be handled the same way than the keyboard keys.
+
 Triggers and joysticks can also be used as buttons (even if in fact they return a float value instead of a boolean one), they use a threshold of 80% of activation course by default.
 
 Here are the equivalent keys for a Xbox 360 Controller (considering that the gamepad uses the index 0 on the computer)
