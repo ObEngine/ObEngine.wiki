@@ -34,6 +34,7 @@
 - [📷 Camera](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 - [🗺 Map files](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 - [🏭 The ResourceManager](https://github.com/Sygmei/ObEngine/wiki/Not-available)
+- [🎮 Gamepads and Joysticks](https://github.com/ObEngine/ObEngine/wiki/Gamepads-and-joysticks)
 
 ## 😭 Advanced knowledge
 
