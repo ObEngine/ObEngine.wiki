@@ -131,7 +131,7 @@ Road to 1.0 : https://github.com/Sygmei/ObEngine/wiki/Road-to-1.0
 - [➡️ PositionTransformers](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 - [🏭 The ResourceManager](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Using the ResourceManager
-- [🎮 Gamepads and Joysticks](https://github.com/ObEngine/ObEngine/wiki/Gamepads-and-joysticks)
+- [🎮 Gamepads and Joysticks](https://github.com/ObEngine/ObEngine/wiki/Gamepads-and-joysticks) : Learning how to use gamepads
 
 ## 😭 Advanced knowledge
 
