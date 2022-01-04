@@ -184,3 +184,153 @@ end);
 As you may have noticed, all Tasks take **at least** a parameter named `ctx`.
 
 `ctx` provides a bunch of useful functions such as `wait_for` or `wake`, you can see it as a helper object with methods to manipulate the Task flow.
+
+```lua
+function Task.MyTask(ctx)
+  -- Don't forget to use colon ":" instead of dot "." to call ctx methods as it is an object and not a simple table
+  ctx:wait_for(3);
+end
+
+You can also ask for additional parameters in a Task after the `ctx` parameter
+
+```lua
+function Task.MyTask(ctx, name, age)
+  print(("Hello, my name is %s"):format(name));
+  ctx:wait_for(3);
+  print(("And I am %d years old"):format(age));
+end
+
+-- Use the dot "." syntax to call the task
+Task.MyTask("Bob", 50);
+```
+
+> ⚠️ You do not need to pass the `ctx` parameter, it is injected automatically !
+
+## Calling a Task
+
+As shown above, calling a task is really easy, it works like a normal function except that the `ctx` parameter is injected automatically.
+
+However, there is a few pitfalls that you must avoid.
+
+### Calling a Task from a Task
+
+There is 3 different ways to call a Task from another Task : 
+- Running both concurrently
+- Waiting from the child Task to complete
+- Moving from the current Task to the next Task
+
+#### Running both concurrently
+
+One **really** important thing to understand is that Tasks are not asynchronous, they are just fragment of codes executed by different hooks in an elegant way, if you put blocking code inside a Task, the program will hang.
+
+The first way to execute a Task within another Task is the following one : 
+
+```lua
+local start_epoch;
+
+function timed_print(text)
+    local time_elapsed = obe.Time.epoch() - start_epoch;
+    print(("%s\t(%ds)"):format(text, math.floor(time_elapsed)));
+end
+
+function Task.ParentTask(ctx)
+    start_epoch = obe.Time.epoch();
+    timed_print("[ParentTask] started");
+    ctx:wait_for(3);
+    Task.ChildTask();
+
+    timed_print("[ParentTask] Wait for 1 second");
+    ctx:wait_for(1);
+    timed_print("[ParentTask] Wait for 1 second done");
+
+    timed_print("[ParentTask] Wait for 6 seconds");
+    ctx:wait_for(6);
+    timed_print("[ParentTask] Wait for 6 seconds done");
+end
+
+function Task.ChildTask(ctx)
+    timed_print("[ChildTask] started");
+
+    -- Synchronous sleep, blocks the whole program for 5 seconds
+    timed_print("[ChildTask] Synchronous sleep for 5 seconds")
+    local start = obe.Time.epoch();
+    while obe.Time.epoch() - start < 5 do
+    end
+    timed_print("[ChildTask] Synchronous sleep for 5 seconds done")
+
+    timed_print("[ChildTask] Wait for 3 seconds");
+    ctx:wait_for(3);
+    timed_print("[ChildTask] Wait for 3 seconds done");
+
+    timed_print("[ChildTask] Wait for 4 second");
+    ctx:wait_for(4);
+    timed_print("[ChildTask] Wait for 4 seconds done");
+end
+
+Task.ParentTask();
+```
+
+This snippet will result in the following output : 
+```scss
+[ParentTask] 	started                    		(0s)
+[ChildTask] 	started                     		(3s)
+[ChildTask] 	Synchronous sleep for 5 seconds     	(3s)
+[ChildTask] 	Synchronous sleep for 5 seconds done    (8s)
+[ChildTask]	Wait for 3 seconds                  	(8s)
+[ParentTask] 	Wait for 1 second                  	(8s)
+[ParentTask]	Wait for 1 second done                  (9s)
+[ParentTask]	Wait for 6 seconds                 	(9s)
+[ChildTask]	Wait for 3 seconds done                 (11s)
+[ChildTask]	Wait for 4 second                   	(11s)
+[ParentTask]	Wait for 6 seconds done                 (15s)
+[ChildTask] 	Wait for 4 seconds done                 (15s)
+```
+
+As you can see, the synchronous sleep blocked the whole execution whereas the "Wait for" instructions allowed for the ParentTask and the ChildTask to execute concurrently (but **not** in parallel since we are in a synchronous model).
+
+Keep in mind that the `wait_for` function is not a simple "sleep", what is does behind the scenes is that it yields the running coroutine and hooks on an event to resume the coroutine.
+
+#### Waiting for the child Task to complete
+
+The `wait_for` function is a really powerful tool which allows you to await on a lot of different things, one of those thing being another Task !
+
+If we take the previous example but change the way we call the `ChildTask`
+
+```lua
+function Task.ParentTask(ctx)
+  -- ...
+  ctx:wait_for(Task.ChildTask);
+  -- ...
+end
+```
+
+The execution output will now look like this : 
+```scss
+[ParentTask] 	started    				(0s)
+[ChildTask] 	started     				(3s)
+[ChildTask] 	Synchronous sleep for 5 seconds     	(3s)
+[ChildTask] 	Synchronous sleep for 5 seconds done    (8s)
+[ChildTask] 	Wait for 3 seconds  			(8s)	
+[ChildTask] 	Wait for 3 seconds done     		(11s)
+[ChildTask] 	Wait for 4 second   			(11s)
+[ChildTask] 	Wait for 4 seconds done     		(15s)
+[ParentTask]	Wait for 1 second  			(15s)
+[ParentTask] 	Wait for 1 second done     		(16s)
+[ParentTask] 	Wait for 6 seconds 			(16s)
+[ParentTask] 	Wait for 6 seconds done    		(22s)
+```
+
+As you can see, instead of 15 seconds, it took 22 seconds this time. `ParentTask` waited for the `ChildTask` to complete before continuing its own execution.
+
+⚠️ If you need to wait for a task which requires parameters, you can pass them to the `wait_for` function and they will be forwarded to the task. Do not wrap the Task call into a function because it has a very different meaning !
+
+```lua
+function Task.ParentTask(ctx)
+  ctx:wait_for(Task.ChildTask, "Bob", 50);
+end
+
+function Task.ChildTask(ctx, name, age)
+  ctx:wait_for(3);
+  print(("My name is %s and I am %d years old"):format(name, age));
+end
+```
