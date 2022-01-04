@@ -517,3 +517,22 @@ This is quite practical for tweens, since the function is hooked to `Event.Game.
 ### Wait for other tasks
 
 See [Waiting for the child Task to complete](#waiting-for-the-child-task-to-complete) section.
+
+## The `wake` function
+
+The `ctx` object does not only have the `wait_for` method. It also has the `wake` method which is far less common.
+
+The `wake` function is used to schedule a wake up of the coroutine on the next `Event.Game.Update`, it is available so you can implement your own `wait_for`-like functions.
+
+For example, if you wanted to reimplement a simple `wait_for_seconds` function, it would look like this : 
+```lua
+function wait_for_seconds(ctx, seconds)
+  schedule():after(seconds):run(function()
+    ctx:wake();
+  end);
+end
+
+function Task.MyTask(ctx)
+  wait_for_seconds(ctx, 10);
+end
+```
