@@ -127,6 +127,10 @@ function Task.PanCameraDown(ctx)
   end);
 end
 
+function Task.Success(ctx)
+  print("Success");
+end
+
 function Task.CutScene(ctx)
   -- Step 1
   ctx:wait_for(Task.PanCameraDown);
@@ -147,7 +151,7 @@ function Task.CutScene(ctx)
     return not Engine.Scene:doesGameObjectExists("projectile");
   end);
   -- Step 6
-  print("Success");
+  return Task.Success();
 end
 
 function Local.Init()
