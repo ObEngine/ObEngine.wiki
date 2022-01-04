@@ -1,5 +1,7 @@
 Tasks are a useful primitive for state machines, cutscenes and everything that needs to await for a sequence of events.
 
+## Example
+
 Here is a cutscene example : 
 - First of all you pan the camera 1200px down for 3 seconds
 - Then, you wait for the user to trigger Action "Jump"
@@ -158,3 +160,27 @@ function Local.Init()
   Task.CutScene();
 end
 ```
+
+Much more readable isn't it ? Let's dive a bit into details.
+
+## Creating a Task
+
+Creating a Task is really easy, all you have to do is to define a function in the `Task` table (just like you do with Events in the `Event` table) and ÖbEngine will magically turn this function into a Task.
+
+```lua
+function Task.MyTask(ctx)
+  print("I am a task now");
+end
+```
+
+Don't want to put the function into the `Task` table ? No problem, you can define it anywhere, just wrap the function with a call to the `Task` function (yes, it is both a table to store tasks and a function to create free tasks).
+
+```lua
+local MyFreeTask = Task(function(ctx)
+  print("I am a free task");
+end);
+```
+
+As you may have noticed, all Tasks take **at least** a parameter named `ctx`.
+
+`ctx` provides a bunch of useful functions such as `wait_for` or `wake`, you can see it as a helper object with methods to manipulate the Task flow.
