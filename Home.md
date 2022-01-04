@@ -102,6 +102,7 @@ Road to 1.0 : https://github.com/Sygmei/ObEngine/wiki/Road-to-1.0
 : Manage DeltaTime and more with the FramerateManager
 - [🎨 Using the Canvas](https://github.com/Sygmei/ObEngine/wiki/Using-the-Canvas)
 : Draw stuff using the Canvas !
+- [✔️ Tasks](https://github.com/ObEngine/ObEngine/wiki/Tasks) : Implement sequences of actions with ease
 - [🔗 SceneNodes](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Link Scene elements together with SceneNodes
 - [🚋 Trajectories](https://github.com/Sygmei/ObEngine/wiki/Not-available)
