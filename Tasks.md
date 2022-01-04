@@ -122,7 +122,7 @@ function Task.PanCameraDown(ctx)
     3
   );
   tween:start();
-  ctx:wait_for(function()
+  ctx:wait_for(function(evt)
     local new_position = tween:step(evt.dt);
     camera:setPosition(new_position);
     return tween:done();
@@ -187,7 +187,8 @@ As you may have noticed, all Tasks take **at least** a parameter named `ctx`.
 
 ```lua
 function Task.MyTask(ctx)
-  -- Don't forget to use colon ":" instead of dot "." to call ctx methods as it is an object and not a simple table
+  -- Don't forget to use colon ":" instead of dot "."
+  -- to call ctx methods as it is an object and not a simple table
   ctx:wait_for(3);
 end
 ```
@@ -440,3 +441,79 @@ Step2 starts
 Step1 exits
 Step2 exits
 ```
+
+## The `wait_for` function
+
+The `wait_for` function is the component that makes tasks so handy !
+
+As shown in the first example, it can wait for quite a lot of things.
+
+### Wait for time
+
+The easiest way to use `wait_for` is with an amount of seconds : 
+```lua
+function Task.MyTask(ctx)
+  -- Waits for 5 seconds
+  ctx:wait_for(5);
+end
+```
+
+You can also use time conversion functions with it
+```lua
+function Task.MyTask(ctx)
+  -- Equivalent to ctx:wait_for(5);
+  ctx:wait_for(obe.Time.seconds(5));
+  ctx:wait_for(obe.Time.milliseconds(500));
+  ctx:wait_for(obe.Time.microseconds(800000));
+  ctx:wait_for(obe.Time.minutes(24));
+  ctx:wait_for(obe.Time.hours(12));
+  ctx:wait_for(obe.Time.days(2));
+  -- You will probably not need this but who knows
+  ctx:wait_for(obe.Time.weeks(3));
+end
+```
+
+### Wait for event
+
+The `wait_for` function accepts Events as parameter, it will then resume the coroutine when the event has been triggered.
+
+```lua
+function Task.MyTask(ctx)
+  -- Waits for the "K" key state to be modified (Pressed, Released, Hold)
+  ctx:wait_for(Event.Keys.K);
+  -- It also accepts a second parameter where you can add a continuation condition
+  -- In this case it waits until key "K" is "Pressed" (and not just any state)
+  ctx:wait_for(Event.Keys.K, function(evt)
+    return evt.state == obe.Input.InputButtonState.Pressed
+  end);
+  -- You can either use the hook form or the string form, both works the same
+  ctx:wait_for("Event.Keys.K");
+  -- This allows for easier event consumption, even from namespaces you don't listen to
+  ctx:wait_for("CustomEventNamespace.CustomEventGroup.CustomEvent");
+end
+```
+
+When using a secondary condition parameter, the function will receive `evt` like a normal event so you can use the Event values.
+
+### Wait for arbitrary condition
+
+You can pass a function to `wait_for`, it will hook to `Event.Game.Update` and check if the function returns a truthy value (not `false` or `nil`).
+
+```lua
+function Task.MyTask(ctx)
+  -- From 1 to 10 in 5 seconds
+  local tween = obe.Animation.Tween(1, 10, 5);
+  tween:start();
+  ctx:wait_for(function(evt)
+    local value = tween:step(evt.dt);
+    print(value);
+    return tween:done();
+  end);
+end
+```
+
+This is quite practical for tweens, since the function is hooked to `Event.Game.Update`, you can perform updates before returning the continuation value.
+
+### Wait for other tasks
+
+See [Waiting for the child Task to complete](Waiting-for-the-child Task-to-complete) section.
