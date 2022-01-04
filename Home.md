@@ -47,6 +47,16 @@ Road to 1.0 : https://github.com/Sygmei/ObEngine/wiki/Road-to-1.0
 : Access the requirements values !
   - [🖊 ObEngine API](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Use the ObEngine API
+- [🔫 Events](https://github.com/Sygmei/ObEngine/wiki/Not-available)
+: Learn more about the events
+  - [🔫 Listeners](https://github.com/Sygmei/ObEngine/wiki/Not-available)
+: How to listen to an event
+  - [🔫 EventGroups](https://github.com/Sygmei/ObEngine/wiki/Not-available)
+: Managing Events with EventGroups
+  - [🔫 EventNamespace](https://github.com/Sygmei/ObEngine/wiki/Not-available)
+: Managing EventGroups with EventNamespaces
+  - [🔫 Scheduler](https://github.com/Sygmei/ObEngine/wiki/Not-available)
+: Playing with schedulers
 - [📜 Read the Docs](https://github.com/Sygmei/ObEngine/wiki/Read-the-Docs)
 : Read docs to learn more about the engine
 - [⌨️ Keyboard and Actions](https://github.com/Sygmei/ObEngine/wiki/Not-available)
@@ -96,20 +106,6 @@ Road to 1.0 : https://github.com/Sygmei/ObEngine/wiki/Road-to-1.0
 : Link Scene elements together with SceneNodes
 - [🚋 Trajectories](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Moving your objects with Trajectories
-- [🔫 Triggers](https://github.com/Sygmei/ObEngine/wiki/Not-available)
-: Learn more about the triggers
-  - [🔫 Triggers](https://github.com/Sygmei/ObEngine/wiki/Not-available)
-: The simpliest Trigger class
-  - [🔫 TriggerGroup](https://github.com/Sygmei/ObEngine/wiki/Not-available)
-: Managing Triggers with TriggerGroup
-  - [🔫 TriggerDatabase](https://github.com/Sygmei/ObEngine/wiki/Not-available)
-: Managing TriggerGroup with TriggerDatabase
-  - [🔫 TriggerDelay](https://github.com/Sygmei/ObEngine/wiki/Not-available)
-: Delaying Triggers
-  - [🔫 Managing a TriggerGroup](https://github.com/Sygmei/ObEngine/wiki/Not-available)
-: Creating and Managing a TriggerGroup
-  - [🔫 Joining a TriggerGroup](https://github.com/Sygmei/ObEngine/wiki/Not-available)
-: Joining an existing TriggerGroup
 - [🖱 Cursor and Constraints](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 : Using the Cursor
 - [📁 Mounting and Paths](https://github.com/Sygmei/ObEngine/wiki/Not-available)
