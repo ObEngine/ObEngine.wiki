@@ -26,7 +26,7 @@
 - [✂️ Using Utils](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 - [⌚️ Manipulating Time](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 - [🎨 Using the Canvas](https://github.com/Sygmei/ObEngine/wiki/Not-available)
-- [✔️ Tasks](https://github.com/Sygmei/ObEngine/wiki/Not-available)
+- [✔️ Tasks](https://github.com/ObEngine/ObEngine/wiki/Tasks)
 - [🖱 Cursor and Constraints](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 - [⌨️ Keyboard and Actions](https://github.com/Sygmei/ObEngine/wiki/Not-available)
 - [📁 Mounting and Paths](https://github.com/Sygmei/ObEngine/wiki/Not-available)
