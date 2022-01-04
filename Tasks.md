@@ -190,6 +190,7 @@ function Task.MyTask(ctx)
   -- Don't forget to use colon ":" instead of dot "." to call ctx methods as it is an object and not a simple table
   ctx:wait_for(3);
 end
+```
 
 You can also ask for additional parameters in a Task after the `ctx` parameter
 
@@ -212,14 +213,12 @@ As shown above, calling a task is really easy, it works like a normal function e
 
 However, there is a few pitfalls that you must avoid.
 
-### Calling a Task from a Task
-
 There is 3 different ways to call a Task from another Task : 
 - Running both concurrently
 - Waiting from the child Task to complete
 - Moving from the current Task to the next Task
 
-#### Running both concurrently
+### Running both concurrently
 
 One **really** important thing to understand is that Tasks are not asynchronous, they are just fragment of codes executed by different hooks in an elegant way, if you put blocking code inside a Task, the program will hang.
 
@@ -290,7 +289,7 @@ As you can see, the synchronous sleep blocked the whole execution whereas the "W
 
 Keep in mind that the `wait_for` function is not a simple "sleep", what is does behind the scenes is that it yields the running coroutine and hooks on an event to resume the coroutine.
 
-#### Waiting for the child Task to complete
+### Waiting for the child Task to complete
 
 The `wait_for` function is a really powerful tool which allows you to await on a lot of different things, one of those thing being another Task !
 
@@ -340,7 +339,7 @@ function Task.ChildTask(ctx, name, age)
 end
 ```
 
-#### Moving from the current Task to the next Task
+### Moving from the current Task to the next Task
 
 Tasks are often use for state machines, moving from a state to another.
 
