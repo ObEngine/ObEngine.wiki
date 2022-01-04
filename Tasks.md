@@ -149,3 +149,8 @@ function Task.CutScene(ctx)
   -- Step 6
   print("Success");
 end
+
+function Local.Init()
+  Task.CutScene();
+end
+```
