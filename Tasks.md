@@ -81,7 +81,7 @@ function Step5(evt)
 end
 
 function Step6(evt)
-  print("Success");
+  print("Success !");
   step = 7;
 end
 
@@ -128,7 +128,7 @@ function Task.PanCameraDown(ctx)
 end
 
 function Task.Success(ctx)
-  print("Success");
+  print("Success !");
 end
 
 function Task.CutScene(ctx)
