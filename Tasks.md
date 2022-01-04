@@ -4,7 +4,7 @@ Here is a cutscene example :
 - First of all you pan the camera 1200px down for 3 seconds
 - Then, you wait for the user to trigger Action "Jump"
 - Then, wait for 10 seconds, doing nothing
-- Then, you wait for the user to press the Spacebar
+- Then, you wait for the user to press the Spacebar, doing so will create a projectile
 - Then, you wait for the GameObject projectile to disappear
 - Finally, you print "Success !"
 
@@ -30,7 +30,11 @@ function Step1(evt)
   local camera = Engine.Scene:getCamera();
   if tween == nil then
     local camera_position = camera:getPosition();
-    tween = obe.Animation.Tween(camera_position, camera_position + obe.Transform.UnitVector(0, 1200, obe.Transform.Units.ScenePixels), 3);
+    tween = obe.Animation.Tween(
+      camera_position,
+      camera_position + obe.Transform.UnitVector(0, 1200, obe.Transform.Units.ScenePixels),
+      3
+    );
     tween:start();
   else
     local new_position = tween:step(evt.dt);
@@ -97,3 +101,51 @@ function Event.Game.Update(evt)
   end
 end
 ```
+
+As you can see, the code is quite big for what we want to achieve and it is not very readable.
+
+We encounter this problem because of the what we call "the game loop" : A game can not have blocking code in the main thread otherwise the screen will not refresh, events will not be handled and the program will hang (after a few seconds).
+
+ÖbEngine provides a way to keep this kind of code elegant while keeping the game loop smooth : Tasks.
+
+Let's rewrite the code above using tasks : 
+
+```lua
+function Task.PanCameraDown(ctx)
+  local camera = Engine.Scene:getCamera();
+  local camera_position = camera:getPosition();
+  local tween = obe.Animation.Tween(
+    camera_position,
+    camera_position + obe.Transform.UnitVector(0, 1200, obe.Transform.Units.ScenePixels),
+    3
+  );
+  tween:start();
+  ctx:wait_for(function()
+    local new_position = tween:step(evt.dt);
+    camera:setPosition(new_position);
+    return tween:done();
+  end);
+end
+
+function Task.CutScene(ctx)
+  -- Step 1
+  ctx:wait_for(Task.PanCameraDown);
+  -- Step 2
+  ctx:wait_for("Event.Actions.Jump");
+  -- Step 3
+  ctx:wait_for(10);
+  -- Step 4
+  ctx:wait_for(Event.Keys.Space, function(evt)
+    return evt.state == obe.Input.InputButtonState.Pressed
+  end);
+  Engine.Scene:createGameObject("Projectile", "projectile") {
+    velocity = 5,
+    angle = 90
+  };
+  -- Step 5
+  ctx:wait_for(function()
+    return not Engine.Scene:doesGameObjectExists("projectile");
+  end);
+  -- Step 6
+  print("Success");
+end
