@@ -516,4 +516,4 @@ This is quite practical for tweens, since the function is hooked to `Event.Game.
 
 ### Wait for other tasks
 
-See [Waiting for the child Task to complete](Waiting-for-the-child Task-to-complete) section.
+See [Waiting for the child Task to complete](/Waiting-for-the-child Task-to-complete) section.
