@@ -326,11 +326,118 @@ As you can see, instead of 15 seconds, it took 22 seconds this time. `ParentTask
 
 ```lua
 function Task.ParentTask(ctx)
+  -- DO THIS
   ctx:wait_for(Task.ChildTask, "Bob", 50);
+  -- BUT DO NOT DO THIS
+  ctx:wait_for(function()
+    Task.ChildTask("Bob", 50);
+  end);
 end
 
 function Task.ChildTask(ctx, name, age)
   ctx:wait_for(3);
   print(("My name is %s and I am %d years old"):format(name, age));
 end
+```
+
+#### Moving from the current Task to the next Task
+
+Tasks are often use for state machines, moving from a state to another.
+
+Here each state can be represented by a Task : 
+
+```lua
+function Task.Step1NonConcurrentTask(ctx)
+  print("Step 1.a");
+  ctx:wait_for(1);
+  print("Step 1.a done");
+end
+
+function Task.Step1ConcurrentTask(ctx)
+  print("Step 1.b");
+  ctx:wait_for(1);
+  print("Step 1.b done");
+end
+
+function Task.Step1(ctx)
+  print("Step 1");
+  ctx:wait_for(Task.Step1NonConcurrentTask);
+  Task.Step1ConcurrentTask();
+  return Task.Step2();
+end
+
+function Task.Step2(ctx)
+  print("Step 2");
+  return Task.Step3();
+end
+
+function Task.Step3(ctx)
+  print("Step 3");
+end
+
+Task.Step1();
+```
+
+As you could expect, the output is the following one : 
+```scss
+Step 1
+Step 1.a
+Step 1.a done
+Step 1.b
+Step 2
+Step 3
+Step 1.b done
+```
+
+There is one very important detail here that you may not have noticed : 
+```lua
+return Task.Step2();
+-- and
+return Task.Step3();
+```
+
+Why do we need to use the `return` keyword ? After all, `Step3` returns nothing so we should not have to return in `Step1` and `Step2` either.
+
+Using the `return` keyword here has little to do with returning actual values but rather taking advantage of Lua's tail-call-optimization mechanism.
+
+When you do this : 
+
+```lua
+function Task.Step1(ctx)
+  Task.Step2();
+end
+
+function Task.Step2(ctx)
+end
+```
+
+The execution flow goes like this : 
+```
+Step1 starts
+Step2 starts
+Step2 exits
+Step1 exits
+```
+
+> Note that yielding from `Step2` would have changed the execution flow but let's omit this for now
+
+The problem is that `Step1` is kept alive even if it has nothing left to do. For small sequences it is not a big problem but when you start to have more complex state machines with loops and branches, you might accidently hit a stack overflow.
+
+It is good practice to always `return` the next task if it is the last thing the current task has to do so you can take advantage of tail-call-optimisation.
+
+```lua
+function Task.Step1(ctx)
+  return Task.Step2();
+end
+
+function Task.Step2(ctx)
+end
+```
+
+The execution flow now goes like this : 
+```
+Step1 starts
+Step2 starts
+Step1 exits
+Step2 exits
 ```
