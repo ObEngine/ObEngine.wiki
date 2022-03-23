@@ -200,6 +200,13 @@ Open the `ObEngine.sln` file with Visual Studio, you should get something like t
 
 (The interface might be a bit different on your computer)
 
+> ⚠️ If you work on Visual Studio you have to indicate to the engine that the engine files are located on the "Current Working Directory" instead of the "Executable Directory". Edit the `mount.vili` file and add this `obe` entry (used to locate engine files) to the `mounts` object (or create it if does not exists).
+> ```yaml
+> mounts:
+>     obe: "cwd://."
+> ```
+
+
 Just click on "Local Windows Debugger" and it should start compiling everything (It might take a lot of time so go make yourself a ☕️). 
 
 > If you get a lot of "Cannot open include file : 'SFML...." : Click on Build (on top) > Cancel. 
